@@ -1,3 +1,4 @@
+# Prints how the MakeHuman body is organized: groups, bones, weights
 import numpy as np, json, collections
 B='mh/makehuman/data/'
 V=[];VT=[];F=collections.defaultdict(list);FT=collections.defaultdict(list);g=None;order=[]

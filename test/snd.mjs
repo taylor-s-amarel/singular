@@ -1,3 +1,4 @@
+// measures the sounds of Chipped
 import { open } from './lib.mjs'; const { b, p, errs } = await open('/chipped/index.html', { w: 320, h: 180 }); await p.waitForFunction('window.chipped?.ready', null, { timeout: 120000 }); await p.addScriptTag({ path: 'agent.js' });
 await p.click('#play'); await p.waitForTimeout(300);
 console.log(await p.evaluate(`chipped.manual=true; [chipped.sound.ctx?.state, chipped.sound.ctx?.sampleRate]`));

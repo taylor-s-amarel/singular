@@ -2,61 +2,45 @@
 
 Dec 31, 2026 · @Taylor Amarel
 
-You are a chip in an ant, living off your own giant wrecked body. Beat a creature and you choose: eat it and wear its best part, or take it and become it. Either way you get its memories, and an old memory is a place you can walk into. This plan turns that into modules a group of people and agents can build side by side.
+You are an ant that came out of the sea, in a war that is thousands of years old. You can be anybody, and everybody you have been stays tied to you by a living gold thread. That thread is the game: you tie rings around dead ground, send fire, weight or time along it, and carry it from the beach to the last fortress. This plan turns that into modules a group of people and agents can build side by side.
+
+The story, the laws and the priorities are in the [game constitution](https://claude.ai/artifact/DqxA8LZdsiqaBCgmexZVDj). Everything you can look at is in [the atlas](https://claude.ai/artifact/5ZmCUs4txWjamXFgQDQeLx). All the code is in the repository: [github.com/taylor-s-amarel/singular](https://github.com/taylor-s-amarel/singular).
 
 ## The story, minute by minute
 
-You start as one of the elite, flying beside a Supercarrier, and end by choosing what kind of mind to be. In between, your first level and your final boss are the same thing: you. The minutes are targets for a first run.
+The opening tells a legend about somebody else, and then you are an ant. Only the last door says who that somebody was. The minutes are targets for a first run.
 
-| Minutes | What happens | You are | Where you stand |
+| Minutes | What happens | You are | Where |
 | --- | --- | --- | --- |
-| 0–2 | **Brand new.** You are one of the elite, in a human android body fresh out of the box, soaring like an eagle beside the Supercarrier | An android with wings | The sky |
-| 2–3 | **Shot down.** The people of the mountain were never let aboard. Today they start a revolution, and you are the easiest thing to hit. Your body shatters, and you watch your own hand go past | An android in pieces | The fall |
-| 3–4 | **The river.** Your chip drifts underwater for thousands of years. Floods carry the rest of you to the same bend, piece by piece: a hand, a chest, a face | A chip | Under water |
-| 4–6 | **Take your shot.** Your old finger still works, and it can fire you. You bounce off a beetle. A bird shakes you out. Then an ant holds still, and you turn around, and the hill is your face | A chip, then an ant | Now |
-| 6–10 | **First meal.** A repair drone has been at its job since that day. For ten seconds you stand in its memory, and the mossy hill is you, whole and burning. Then mites swarm, rubbish rains from the city that is still up there, and you force your way into your first body | Ant, mite | Now, and the day you fell |
-| 10–13 | **The borrowed finger.** Your old hand twitches. The finger you need as a bridge is gone, so you borrow it from that day | Ant | The day you fell |
-| 13–18 | **The turtle.** It does not fight. It lets you in, and you walk this shore as it was a hundred years ago | Turtle | A hundred years ago |
-| 18–24 | **Up the food chain.** Pill bug, spider, beetle, dragonfly. Eat them or become them, and end up with wings. Meet one more master, fire or ice, depending on which way you walk | Your choice | Now, seen your way or theirs |
-| 24–30 | **Into your own head.** The hatch has no power, so you leave your ant asleep and walk the wires | A chip, nothing more | Signal |
-| 30–35 | **You stand up.** Your old body wakes and wants its chip back. You dodge your own fist by stepping into a day when it lay still | Anything | All of them |
-| The end | **“Identity confirmed.”** Transmit, and a claw lifts one careful ant into a brand-new body. The revolution won ages ago, so this time the elite gets a broom. Or stay, and keep evolving | Android, or yourself | Now |
-| Again | **You jump.** The first time you were shot down. This time it is a choice. Your last life is still down there | Any body you own | Your last life |
-| The true end | **Pure AI Intelligence,** one mind that runs everything, or **Organic Singularity,** where every mind fits with every other. You have been both | Everything you became | The Supercarrier |
+| 0–2 | **The legend.** People solve small tasks for a machine. When it knows enough, it only needs their bodies, and the animals’. High above live the people it is all for. For them it builds somebody who will live forever. She opens her eyes at a party, flies between the towers, and the people below fire the first shot | Nobody yet. You watch | The old world |
+| 2–3 | **Much later.** The war never stopped. The last androids hold a hill with viruses and dead zones, and the earth fights as one. The sea grows something new | Nobody yet | The last stand, then the sea |
+| 3–6 | **The coast.** You crawl out of the surf and tie your first knot: a place you can always come back to | Ant | The primordial coast |
+| 6–16 | **The moss delta.** A giant face in the moss looks familiar. Slip into a mite and a pill bug, drive the demons out, and tie your first ring around a tower. The ground comes back to life | Ant, mite, pill bug | Her face, the boards, the hand |
+| 16–22 | **Up into the trees.** The ring goes into the air. Spiders, squirrels and a siren in the oldest tree | Jumping spider | The one forest |
+| 22–28 | **Under the ground.** A hall full of desks with a mushroom on every chair. You find the demon by listening | Night snail | The fungus country |
+| 28–35 | **The Works.** Machines join your thread and change sides | Repair drone | The rust country |
+| After that | The embers, the heath, the canyons, the jungle, the reef, the desert, the mirror flats and the snow. Every stop gives the thread something the next one needs | Whoever fits | Nine more countries |
+| The gun | One shot is left. It carries you over the wall | Everybody, and one of them has wings | The village on the rock |
+| The end | **The last ring is a seed.** Then the door opens, and the opening plays again. This time the white hands are yours | The first of them | The black bowl |
+| The choice | **Pure AI Intelligence,** one mind that runs everything, or **Organic Singularity,** where nobody has to be anybody | You decide | In front of the AI |
 
-**The beacon says 47 years.** That is how long your chip was awake, and it is the only clock you have. The river knows it was thousands. You learn that from the oldest mind in the forest, just before you decide whether to call home.
+**The AI thinks that 47 years have passed.** That is what was left in its last power cell, and it is the only clock it has. The river knows that it was thousands.
 
 ## The way up, and all the ways to lose your place
 
-The river starts under the tower and ends at the sea. You always climb, and you can see the tower from the first minute.
+The way leads through all fourteen countries, and you can see the black mountain from almost everywhere. From thirteen of them a red thread runs to the fortress. You turn them gold one by one.
 
-*Diagram: You climb from the beach to the tower, and lose your place in different ways (the whole route, from the beach to the Supercarrier)*
+| Part of the way | Stops | What your thread learns there |
+| --- | --- | --- |
+| The south | The primordial coast, the moss delta, the one forest | Home, water, silk |
+| The west | The fungus country, the rust country, the ember fields | Going through the ground, machines, warmth |
+| The middle | The quiet heath | Strength |
+| The east | The root canyons, the seed jungle, the coral rings, the glass desert, the mirror flats | Letting go, seeds, many hands, light, reflection |
+| Up | The snow ring, the gun, the fortress | Stillness, one shot, we |
 
-washed down: back to the beach, years later\
-blown away: anywhere at all\
-buried\
-The beach\
-your finger\
-hermit crab\
-The marsh\
-your hand\
-turtle, frog\
-The bend\
-your chest and face\
-ants, spider, dragonfly\
-The caves\
-cores that sank\
-fungus, bats\
-The mountain\
-the gun that hit you\
-hawk, old mechs\
-The tower\
-the way up\
-squirrel, drones\
-the first thirty minutes\
-after that, and New Game+
+Within these parts you choose the order yourself, as long as you bring what a stop needs.
 
-**You meet your own body on the way.** A finger on the beach still works, and that is your gun. A hand lies in the marsh. Your chest and your face are at the bend, where the floods left them.
+**You meet somebody’s body on the way, and it looks familiar.** A finger on the beach, a hand and half a face in the moss, a golden shoulder plate with nuts in it, miles of black hair that the fungus uses as wires, a bracer, a shoe full of rain, a chest, a roof of white silk, an eye, a necklace, and wings in the ice. In the mirror flats there is only your reflection, and it is not an ant.
 
 **What takes you decides where and when you wake up. The river is only one of them.**
 
@@ -88,7 +72,7 @@ after that, and New Game+
 
 ## Taking over a body
 
-Eating a creature gives you its best part. Taking it gives you all of it, for as long as you can hold on.
+Nobody here is an individual, so every living body lets you in, and it stays on your thread when you leave it. Only a body with a demon in it and a machine with its old orders fight back.
 
 **There are three ways in, and they work on living things and machines alike.**
 
@@ -98,7 +82,9 @@ Eating a creature gives you its best part. Taking it gives you all of it, for as
 | **Get eaten** | Leave your body, lie still and shine | Anything hungry, however big | All of it, from the inside, past armor you could never break | You have ten seconds to reach the brain, or you come out the other end |
 | **Attach** | Touch it and hold on | Anything at all: a leaf, a can, a lamp, a falling fridge, a gravity core | Exactly what that thing does, and nothing more | It has no brain to hide in, so when it breaks, you are loose |
 
-A living thing has a will, so it struggles. A thing has none, so it is yours at once, but a leaf can only glide and a can can only roll.
+A plain thing has no mind, so it is yours at once, but a leaf can only glide and a can can only roll. With an infected body you have to find the animal’s own pulse and push the demon out from the inside.
+
+![Taking over a body](images/taking-over.png)
 
 *Diagram: Every fight ends in one choice: eat it or take it (taking over a body, from first hit to going home)*
 
@@ -118,19 +104,20 @@ The numbers below are first guesses, to be changed by playing.
 
 | Rule | First number | Why it is there |
 | --- | --- | --- |
-| First ride | 30 seconds, then it shakes you off | An early takeover is a burst of power, not a new home |
-| Make it yours | Take the same kind 3 times | After that you can stay in it, and start New Game+ as it |
-| What comes with you | Your chip, your neural and what you have learned | Grown parts stay on the body that grew them |
-| The body you left | Falls asleep where you left it, parts and all | You have to hide it, because something may eat it |
-| Reach | You shoot your chip, a few body lengths at first | Miss, and you lie in the open as a chip for 5 seconds |
-| How well it takes | Clean hit: all yours. Half hit: you get the legs and it keeps the mouth. Bounce: you lie in the open | Messy takeovers are the fun part, so a half hit has to stay playable |
-| Machines | No struggle, but a 60 second battery | Drones are easy to take and hard to keep |
-| Your own hand | 10 seconds, only in the boss fight | You can slap your own face with it |
-| Other chips | A rival can take your sleeping body | You meet yourself, wearing everything you grew |
+| A healthy animal | You stay as long as you like | Harmony. It never throws you out |
+| An infected one | Press in time with its pulse, three times | You free it from the inside, and the demon has to jump |
+| A machine | No struggle, but a 60 second battery | Easy to take and hard to keep |
+| The body you left | Stays tied to you and goes about its day | You string bodies together, you never swap them |
+| Whoever grabs you | Hold on for 0.35 s, plus 0.05 s for every point it is stronger than you | Getting caught is a way into the hunter |
+| A ring | Three bodies or more, closed around the tower | What is inside has to let go |
+| A bite | A demon bites through a thread in 2 seconds | You have to guard the thread, not the ant |
+| Reach | You shoot your chip a few body lengths at first | Miss, and you lie in the open for 5 seconds |
+| How well it takes | Clean hit: all yours. Half a hit: you get the legs, and the mouth does what it likes | Messy is the fun part, so half a hit has to stay playable |
+| Your own hand | 10 seconds, only when your threads are her nerves | You can slap your own face with it |
 
 ## Bodies you can take
 
-Each body is a different way to cross the same wreck, so the map changes when you do. All of these are already modelled, rigged and animated, except the hand, which has a model with moving fingers, and the turtle, which still has to be built.
+Each body is a different way to cross the same land, so the map changes when you do. Twenty-five creatures stand in the atlas, modelled and moving, most of them with a version that took in a machine. Eight of them can be played today. The table holds the first ones; the full list, with what each can do alone and on your thread, is in the repository under docs/world.md.
 
 | Body | How it moves | Attack | Its own trick | Part it leaves if you eat it |
 | --- | --- | --- | --- | --- |
@@ -148,7 +135,7 @@ Each body is a different way to cross the same wreck, so the map changes when yo
 | Squirrel (later) | Runs and climbs trees | Tail sting | Powers up junction boxes | Scorpion tail |
 | Hawk (later) | Soars and dives | Talons | Carries a smaller body along | None yet |
 
-The game opens on the ant and the mite. Each new area adds one body: pill bug on the boards, spider when the city blocks the sun, beetle in the chest, dragonfly over the lake, drone inside the skull. Eat five of one kind and its part starts to grow by itself, so a squirrel that lives on scorpions ends up with a sting.
+The game opens on the ant and the mite, and every country adds at least one body: a frog in the delta, a spider in the trees, a snail under the ground, a drone in the Works. Eat five of one kind and its part starts to grow by itself, so a squirrel that lives on scorpions ends up with a sting.
 
 ## When you miss or run out of health, time passes
 
@@ -220,6 +207,8 @@ You can have company in two ways, and they are the two endings of the game in mi
 ## Same place, other times
 
 Neural is memory. Eat or befriend an old enough brain and you can stand in what it remembers, in exactly the same spot. In [The Messenger](https://en.wikipedia.org/wiki/The_Messenger_%282018_video_game%29), special warps swap two eras. Here the doors are creatures, and which time you get depends on whose memory it is.
+
+![One place in four layers](images/four-layers.png)
 
 *Diagram: Three things block your way, and each is open in a different layer (one place in four layers, with the way past each obstacle)*
 
@@ -400,6 +389,8 @@ Four rules make it feel right:
 
 Every driver, whether it is you, a creature’s brain or a test, hands a body the same small record of what it wants. Taking over a creature only changes who writes that record.
 
+![The modules](images/modules.png)
+
 *Diagram: A body never knows who is driving it (the modules and how they connect)*
 
 Controls: you · keyboard, gamepad, touch\
@@ -413,35 +404,37 @@ World and Layers: the wreck now, and the wreck as others remember it · answers 
 what just happened\
 Around the bodies · these react to what happened and never steer a body themselves · Story · words, fragments, endings · Life · who eats whom, what falls · Grow · neural, levels, mixed parts · Look · light, moss, water, focus · Sound · made in code, per body · Screen · health, heat, grow screen
 
-| Module | What it owns | What the others get from it | State |
+| Module | What it owns | Where it is | State |
 | --- | --- | --- | --- |
-| Intent | The record of what a driver wants this moment | The only way to steer a body | To do |
-| Controls | Keyboard, mouse, gamepad, touch, changing keys | Intent for your body | To do |
-| Brains | Hunting, fleeing, feeding, learning from wins | Intent for every other body | To do |
-| Chip | Open, struggle, take, go home, sleeping bodies | Who drives which body | To do |
-| Mover | Walking on walls, jumping, flying, swimming | Where a body is and which way is up for it | To do |
-| Legs | Feet that find a hold on any surface | Leg positions and footfalls | Works |
-| Fight | Guard, hits, heat, dodges, slow motion | Hits, openings and deaths | To do |
-| Bodies | One folder each: model, rig, numbers, trick | 14 rigged characters so far, none playable yet | Started |
-| Parts | What you can grow and what it changes | 10 models so far, no effects yet | Started |
-| World | Wreck, circuit boards, plants, water, sky | “How far to a surface?” for anyone who asks | Works |
-| Layers | Now, each memory, Signal, dropped memories, what you changed back then | Which world answers for this point | To do |
-| Gravity | Every shifter and how far it reaches | “Which way is down, and how hard?” for anyone who asks | To do |
-| Ages | Turning the world you left into the next one: water, growth, sand, evolved creatures | A new map and new creature numbers | To do |
-| Company | Friends, copies, drones and the one command button | Helpers that follow, guard, fetch or attack | To do |
-| Life | Who eats whom, ants stripping plates, falling rubbish, the blocked sun | New creatures and a changing wreck | To do |
-| Grow | Neural, levels, mixing parts | The rules behind the grow screen | To do |
-| Story | Words that get smarter, fragments, the beacon, endings, New Game+ | Lines, goals and scene changes | To do |
-| Boss | Your own hand, the eye beam, the neck climb, the last bite | A fight where the level moves | Started |
-| Look | Light, moss, water, dust, focus, all as code | The picture | Works |
-| Sound | Every sound made in code | Sound for each body and place | To do |
-| Screen | Health, heat, parts, grow screen, menus | Everything you read | To do |
-| Save | Progress, settings, the bodies you own | What New Game+ starts from | To do |
-| Checks | Robot player, pictures, photo sets for machine learning | Pass or fail, with a picture | Started |
+| Intent and controls | One set of buttons for every body. Keyboard, mouse, gamepad, touch | play/input.js | Works. Touch and gamepad not tried on real devices |
+| Mover | Walking on walls, jumping, flying, swimming | play/walker.js | Works |
+| Brains | What every creature and machine wants | play/critters.js | Works for eight kinds |
+| Chip | Slipping from body to body, holding on, falling out | play/game.js | Works |
+| **Thread** | Who is tied to whom, rings, what runs along it, from I to we | New: play/thread.js | Next |
+| Demons | The virus in a body, driving it out from inside or outside | play/virus.js | Works |
+| Dead zones | Gray ground, virus towers, the life that comes back | play/zones.js | Works. Gets the ring next |
+| The light | One spot in fire, ice, water or earth, and how fast time runs there | engine/moods.js | Works |
+| The island as one body | Six numbers for every patch of ground | play/web.js | First version |
+| Parts | What you grow and what it changes | creatures/ant.js, veins.js | Three work: lens, pump, burner |
+| **Land** | The big world: heights, water, countries, plants, craters | map/land.js, flora.js, fell.js | Works in the atlas. Not in the game yet |
+| World builder | Mountains, rivers, craters and maps from a list | world/ | Works |
+| First place | The giant, the boards, the plants, the water of the delta | world/ in the game | Works |
+| Creatures | One function each: model, legs, chip, moves | creatures/ | 25 modelled, 8 playable |
+| People | Real bodies, faces, clothes, hair, wings | story/ | Works |
+| Ages | The next world out of the last one | play/game.js | Short version |
+| Gravity | Which way is down, and how hard |  | To do |
+| Company | Friends and drones on one button |  | To do. Becomes part of the thread |
+| The opening | The legend as seven moving scenes | story/ | Works |
+| Boss | Her body stands up, and your threads are her nerves |  | To do |
+| Look | Light, moss, water, dust, focus, all as code | engine/ | Works |
+| Sound | Every sound made in code, one tune in five worlds | play/sound.js | Works |
+| Screen | Health, goal, parts, menus | play/main.js | Works |
+| Film | The game’s own scenes, rendered in Blender | film/ | Ten shots done |
+| Checks | A player made of code, pictures of everything | test/, tools/check.mjs | Works |
 
 ## Engine
 
-Stay on three.js until the first ten minutes are fun, and give Bones a one-day trial alongside. Bones is the best fit of the new engines for a team of agents. It has no walking on walls that we could find, and walking on your own moving body is the heart of this game.
+Stay on three.js until the first ten minutes are fun. Bones is worth a one-day trial alongside. Bones is the best fit of the new engines for a team of agents. It has no walking on walls that we could find, and walking on your own moving body is the heart of this game.
 
 | What this game needs | three.js (what we have) | [Bones](https://bloodandbones.dev/) 0.11 | [Unreal 5.9](https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available?lang=en) |
 | --- | --- | --- | --- |

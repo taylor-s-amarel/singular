@@ -1,3 +1,4 @@
+# Reads recorded motion (BVH) and turns it into poses
 import numpy as np, sys, json
 def load(p):
     L=open(p).read().split('\n'); J=[];st=[];i=0;ch=[]

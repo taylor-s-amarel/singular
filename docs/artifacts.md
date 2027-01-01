@@ -20,5 +20,3 @@ Only here, not as artifacts:
 | The whole conversation that made all of this | [`../chat/conversation.md`](../chat/conversation.md) |
 | Ten finished film shots in full HD | [`../clips/`](../clips) |
 | Pictures, sheets and the photo set of the ant | [`../pictures/`](../pictures) |
-
-*Singularity of the Fittest*, an artifact of the same owner, belongs to another project and is not in here.

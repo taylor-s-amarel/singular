@@ -1,4 +1,5 @@
-<!DOCTYPE html><meta charset="utf-8"><title>Film export</title><body style="margin:0;background:#000"><canvas id="c" style="position:fixed;inset:0;width:100%;height:100%"></canvas><script type="module">
+<!DOCTYPE html><!-- storyboard frames on their way to Blender -->
+<meta charset="utf-8"><title>Film export</title><body style="margin:0;background:#000"><canvas id="c" style="position:fixed;inset:0;width:100%;height:100%"></canvas><script type="module">
 import { KIT } from '../src/engine/kit.js'; KIT.detail = 3; KIT.cell = .56;
 const { View } = await import('../src/engine/view.js'), { build } = await import('../src/world/index.js'), { Stage } = await import('./stage.js'), { puff } = await import('./cast.js'), { dump, conf } = await import('./film.js'); conf.pre = 'x' + Math.floor(Date.now() / 1000).toString(36) + '_';
 const v = new View(document.getElementById('c'), 2); v.size(1600, 900, 1); v.p.fade = 0; const P = await build(v), S = window.S = new Stage(v, P); S.film = true; S.puffTex = puff(); S.boardTex = { 'board_map.png': P.city.tex.map.image, 'board_flow.png': P.city.tex.flow.image }; const { FRAMES } = await import('./all.js'); window.FRAMES = FRAMES;

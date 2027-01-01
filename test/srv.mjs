@@ -1,3 +1,4 @@
+// the web server the scripts use, port 8123
 import { fileURLToPath } from 'node:url'; import http from 'http'; import fs from 'fs'; import path from 'path';
 const ROOT = process.env.SP_HOME ?? fileURLToPath(new URL('..', import.meta.url)).replace(/[\\/]$/, ''); // the folder that holds parts, film and test
 const T={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.woff2':'font/woff2','.png':'image/png','.json':'application/json'};

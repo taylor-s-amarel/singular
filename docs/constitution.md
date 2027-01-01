@@ -2,11 +2,15 @@
 
 Dec 31, 2026 · @Taylor Amarel
 
-An ant comes out of the sea and climbs an island. It can slip into other bodies, lose them, and wake up in a world that went on without it, and it doesn’t know why. At the top it finds out that it was once one of the richest people in the world, until a revolution shot them out of the sky. This page says what always holds, what we build first and how we decide. The details behind it are in the [build plan](https://claude.ai/artifact/XG8tgrxuZiohsaoYR25YhZ).
+An ant comes out of the sea and crosses a whole land. It can be anybody, and everybody it has ever been stays tied to it by a living gold thread. When it falls, ages pass, and it wakes up in a world that went on without it. It doesn’t know why. At the top it finds out that it was the first android there ever was, until a revolution shot it out of the sky. This page says what always holds, what we build first and how we decide. The details behind it are in the [build plan](https://claude.ai/artifact/XG8tgrxuZiohsaoYR25YhZ).
 
 ## The whole game on one page
 
-**An ant comes out of the sea to fight in a war that is thousands of years old. It drives out the demons, takes back the dead zones, and climbs the highest hill of an island, where the androids make their last stand. At the top it finds out that it was the first of them.**
+**An ant comes out of the sea to fight in a war that is thousands of years old. It drives out the demons, takes back the dead zones and crosses fourteen countries to the fortress in the black bowl, where the androids make their last stand. At the top it finds out that it was the first of them.**
+
+**You are not the ant. You are the thread.** There are already games where you take over other bodies. Here you never swap one body for another. You string them together, and the thread between them is what you play with.
+
+Seven places on the way hold what is left of you:
 
 | Place | What is left of you there | Its heart: an old power cell, and who lives around it | What you learn |
 | --- | --- | --- | --- |
@@ -21,36 +25,53 @@ An ant comes out of the sea and climbs an island. It can slip into other bodies,
 **What you do, over and over:**
 
 1. **Take it back.** Find a dead zone, drive the demons out, bring down the virus tower in the middle, and watch the life come back.
-2. **Be somebody.** Shoot your chip, get eaten or hold on, and you are in. Nobody minds, because nobody here is an individual.
-3. **See what it sees.** Every body has its own senses, its own past and its own way through.
-4. **Change one spot.** Shine your light, and that spot slips into fire, ice, water or earth.
-5. **Grow.** Eat to evolve, mix parts, and keep friends or make copies of yourself.
-6. **Lose it.** Nobody dies. An element carries you off, ages pass, your memory fades, and the island has moved on without you.
-7. **Belong.** The more you leave alive, the more the island carries you.
+2. **Tie it together.** Whoever you have been stays on your thread. Tie a ring around a dead zone, send water, warmth, weight or time along it, and pull back from I to we.
+3. **Be somebody.** Shoot your chip, get eaten or hold on, and you are in. Nobody minds, because nobody here is an individual.
+4. **See what it sees.** Every body has its own senses, its own past and its own way through.
+5. **Change one spot.** Shine your light, and that spot slips into fire, ice, water or earth.
+6. **Grow.** Eat to evolve, mix parts, and keep friends or make copies of yourself.
+7. **Lose it.** Nobody dies. An element carries you off, ages pass, your memory fades, and the island has moved on without you.
+8. **Belong.** The more you leave alive, the more the island carries you.
 
 **What ties it all together is the power cell.** A cell holds years, and the years were somebody’s. Above, they keep you young. Below, people grow old filling them. After the war they are the warm hearts of the island. At the top, the AI is waiting for more. So every heart on the way up asks you the last question in small: take it, or leave it beating?
 
-## The map: seven regions on one island
+## The map: one land, fourteen countries, thirty craters
 
-**You walk from the beach to the top without a loading screen.** Under the hood the island is seven separate maps. Each one is its own file that can be loaded, tested and built on its own. The next one loads in the background while you go through the passage that leads to it: a gorge, a root tunnel, a cave.
+**The land has a hundred times the area of the first island.** You can see all of it from above and come down into a single crater without a loading screen. Everything in it stands in the 3D map: [Small Parts: the atlas](https://claude.ai/artifact/5ZmCUs4txWjamXFgQDQeLx).
 
-**Every region has two kinds of ground.** Most of it is living land, and that is where you explore, try out bodies, solve things and make friends. The rest is dead zones, and that is where you fight. When you win a dead zone it turns into living land for good. So there is a front line on the map, and you push it uphill.
+**Fourteen countries, each with its own ground, weather, animals and danger:** the primordial coast, the moss delta, the one forest, the fungus country, the rust country, the ember fields, the quiet heath, the root canyons, the seed jungle, the coral rings, the glass desert, the mirror flats, the snow ring and the black bowl.
 
-| Region | What it looks like | Dead zones | What only this region has |
-| --- | --- | --- | --- |
-| 1. Beach | Wet sand, wrecks, tide pools | 1, to learn how it works | New life comes ashore here, and so do you after every age |
-| 2. Marsh | Moss, mushrooms, still water | 4 | A giant head and a giant hand. This is the region in the playable |
-| 3. The bend | A river in a gorge, roots, caves | 3 | The giant body stands up and fights |
-| 4. The old factory | Rust, heat, half-finished bodies | 3 | The fire beetle |
-| 5. The snow line | Ice, pines, frozen wrecks | 3 | The wood frog, and wings in the ice |
-| 6. The gun | A village on the rock | 2 | The gun that fired the first shot |
-| 7. The fortress | Black towers above the clouds | 1, the biggest | The last androids, the AI and the choice |
+**Thirty craters, and each one is a level.** Something fell into every one of them in the war: a city, a ship, a factory, her own body. Around each wreck a world of its own has grown, with its own water, weather, animals and heart. A crater loads on its own, and it can be built and tested on its own.
 
-That makes 17 dead zones. At about two minutes each, plus everything in between, one run takes well over 30 minutes. The numbers are first guesses, to be tuned in play.
+**Every country has two kinds of ground.** Most of it is living land, and that is where you explore, try out bodies, solve things and make friends. The rest is dead zones, and that is where you fight. When you win a dead zone it turns into living land for good. So there is a front line on the map, and you push it uphill.
 
-**Fire, ice, water and earth are not extra maps.** They are four versions of these seven. Your light or a rift changes how a region looks and how fast time runs there, on the same ground.
+**The way up needs all of them.** From thirteen countries a red thread runs to the fortress. Around its end the ground is dead. Tie a living ring around it, and the thread turns gold and is yours. The gate stays shut while one red thread holds. Every stop also gives your thread something that another stop needs, so no country can be left out:
 
-**The sky is the eighth map.** You see it twice: in the opening, and at the very end from the inside.
+|  | Stop | Your ring there | What your thread can do afterwards | What you bring |
+| --- | --- | --- | --- | --- |
+| 1 | The primordial coast | Your first knot, against the tide | **Home:** you can always get back to a place | Nothing |
+| 2 | The moss delta | Three animals around a tower | **Water** runs along it | Home |
+| 3 | The one forest | In the air, from tree to tree | **Silk:** it can hang, and you can swing on it | Water |
+| 4 | The fungus country | Under the ground. You can only hear it | **Ground:** it goes through the soil and under walls | Home |
+| 5 | The rust country | Of machines. Not one of them breathes | **Machines** can hang on it too, and change sides | Ground |
+| 6 | The ember fields | It has to stay wet | **Warmth** runs along it | Water |
+| 7 | The quiet heath | It walks with the herd | **Strength:** one pulls for everybody | Machines |
+| 8 | The root canyons | Of copies, held by what you left behind | **Letting go:** a part of you stays and keeps holding | Silk |
+| 9 | The seed jungle | You don’t tie it, you sow it | **Seeds** travel along it | Letting go |
+| 10 | The coral rings | Eight at once, one for every arm | **Many hands:** eight threads at the same time | Home |
+| 11 | The glass desert | Of light, from mirror to mirror | **Light** runs along it, around every corner | Strength, many hands |
+| 12 | The mirror flats | Upside down, in the reflection | **Reflection:** they see you where you are not | Light |
+| 13 | The snow ring | It stands still. You have one breath | **Stillness:** everybody on it stops, and time waits | Warmth |
+| 14 | The gun | None. There is nobody here to tie | **One shot** carries you over the wall | Stillness, and the wings |
+| 15 | The fortress | Once around the whole land | **We** | Everybody you have been |
+
+**The last ring is a seed.** Nothing has ever grown in the black bowl. Lay a seed on the thread, and it needs soil from the fungus, water from the delta, warmth from the embers, light from the glass and time from the snow. The herd pulls the gate out of the wall, the reflection stands where they shoot, and everybody else holds on. Everybody you have ever been has a job.
+
+Thirty-eight dead zones lie on the way. At two minutes each, plus everything in between, one run takes well over an hour, and the south alone fills the first thirty minutes. The numbers are first guesses, to be tuned in play.
+
+**Fire, ice, water and earth are not extra maps.** They are four versions of the whole land. Your light or a rift changes how a place looks and how fast time runs there, on the same ground. In earth the craters are gone, and the first city still stands.
+
+**The sky is a map of its own.** You see it twice: in the opening, and at the very end from the inside.
 
 ## The story
 
@@ -209,6 +230,26 @@ The war made everything alive grow together into one body, and it takes in the m
 
 **How it works underneath:** every spot on the island carries six numbers: water, warmth, light, food, scent and time. Every plant, creature, machine and raindrop reads them and changes them. Weather, seasons, the light in your hand and you are only other ways to change them. That is why one small thing can travel across the whole map.
 
+## You are the thread
+
+Every body you have been stays tied to you by a living gold thread. It grows out of your chip, and it is what you are. The ant is only where it starts.
+
+| What the thread does | How it plays |
+| --- | --- |
+| The living ring | Tie animals into a ring around a dead zone. When it closes, what is inside has to let go. It is played like Go, on the ground, with living stones. Demons bite the thread, and you mend it |
+| Everything runs along it | Fire, cold, weight, water, light and time. Warmth at one end thaws the ice at the other. A beetle on a ledge and a mite in a hole make a pulley |
+| From I to we | Hold a button and the view pulls back: one ant, then everybody on your thread, then the whole land. The further out, the more you are, and the less exactly you steer |
+| Be something slow | A root that splits a rock in a hundred years, rust, frost, a flame, a river. You choose how long to stay |
+| Ancestors | When you fall, ages pass, and what you left tied together grows together. Tie a beetle to a lamp, and ten thousand years later there are lamp beetles |
+| Your own giant body | Your threads are her nerves. Tie them right, and her finger fires, her eye becomes a searchlight and her breath is wind |
+| The red threads | The demons tie the same way. Theirs run from every country to the fortress, and you turn them one by one |
+
+**The first three come first:** the ring, what runs along it, and the step back from I to we. They go into the playable before anything else.
+
+**It is also the only clue.** You are the one body in the world that can say *I*.
+
+**The chip is part of the body.** It sits under amber, grown into the shell, and gold veins run from it through legs, antennae and wings. It looks different in every animal. What you take in grows along those veins, where everybody can see it.
+
 ## Bodies, friends and gravity
 
 | Part of the game | How it works |
@@ -223,6 +264,25 @@ The war made everything alive grow together into one body, and it takes in the m
 | Friends | Cure it, feed it or save it, and it comes along. You can be it whenever you like. This is how the island works |
 | Gravity | A cracked power cell bends which way is down: float, pull, tilt and tide. The cargo mech does it on purpose, and the broom does it best |
 | Starting again | You can begin the next run as any body you ever owned. The life you lived last time is still out there, and it can be your rival |
+
+## Six pieces of a broken mind
+
+When she fell, her mind broke into six pieces. They live in the animals now, and every region on the way up gives you one back. With all six you stop saying *I* and start saying *we*.
+
+| Piece | Where it comes back | What you can do again | Tricks on the thread |
+| --- | --- | --- | --- |
+| Memory | The coast | Find your way back, and walk the last safe path again | Waymark, food trail, afterimage, false orders, homeward, ambush map |
+| Attention | The moss delta | Do a second thing while you move: keep a thread, a light or an order alive without looking | Silk spool, wingman, snare, shared aim, chorus, dead letter |
+| Identity | The root canyons | See the moment a grab turns into a way in | Backflow, shed shell, echo grip, false pulse, second self, live wire |
+| Control | The rust country | Two things at once: split shots, one hand holds while the other works | Capacitor, stinger, rail pair, dose, overdrive, arc relay |
+| Balance | The snow ring | Keep the horizon when you fall, and take your speed into the next body | Kick off, wing buds, bank force, wing beat, free fall, bail out |
+| Prediction | The gun | See where it will be | Lead, dead angle, second shot, trip line, foregone, slingshot |
+
+### Who eats whom
+
+**Whoever grabs you has opened a door.** Every animal hunts somebody and is hunted by somebody, so getting caught is a way into the hunter. Watch for the sign, wait for the opening, hold on, and you are in. The stronger it is, the longer you have to hold.
+
+**There are three things you can do with anybody.** *Consume* it, and you get its best part. *Slip* into it, and it stays on your thread. *Study* it, and you learn how it moves without touching it. Nothing in the game asks you to kill.
 
 ## Who you fight, and why
 
@@ -267,6 +327,7 @@ These hold in every version of the game. Numbers, creatures and levels can chang
 15. **The last question is a clean one.** Two buttons, no hints about what it costs, and no right answer.
 16. **You can always read the screen.** Friend, enemy, food and danger are clear at a glance, in every world and every light.
 17. **Fun first, then story.** A scene that is no fun with the sound and the words off is not finished.
+18. **You tie, you never swap.** Whoever you have been stays on your thread, and a thread can always be bitten through.
 
 ## Who you are decides what you see
 
@@ -301,7 +362,7 @@ Your old eye still works. It runs on a power cell, so what it shines is years. W
 
 **What you assimilate, you keep.** Every virus tower you bring down leaves a part behind: a lens, a pump, a burning cell. Your ant grows it into its own body, because that is what life here does with broken technology. From then on that light is yours in every body, and you can see the part on your ant. You start as a small ant with one light. You arrive at the top as something nobody has ever seen, half animal and half machine, with all four.
 
-*Image: The same ant in the same spot, four times: burning in the world of fire, frozen in ice, under water, and as glowing roots in the world of earth*
+![The same ant in the same spot, four times: burning in the world of fire, frozen in ice, under water, and as glowing roots in the world of earth](../pictures/one-place-four-worlds.jpg)
 
 | Color | Mood | Time | What happens in the beam | What it opens | Who carries it, and its master |
 | --- | --- | --- | --- | --- | --- |
@@ -416,13 +477,24 @@ The next world is the last one plus time. Each thing follows one short rule, and
 - One thing is sharp at a time, and it is the thing that matters.
 - Everything is made in code: shapes, materials, effects and sound. No image files, so the game stays small.
 
+### Bodies, clothes and film
+
+**Real bodies.** Everybody is built on a real human body: one smooth skin, faces that blink and speak, hair and cloth that move. No dolls, no blocks.
+
+**She has wings,** white feathers with gold, and before the war there is only one of her. The people at the very top are people, the richest there are.
+
+**What people wear comes in layers,** from the inside out: frame, synthetic skin, underwear, undershirt, bodysuit or latex, shirt with trousers or skirt, armor, corset or harness, coat, cape or gown, gloves, boots and jewelry, and the wings last. Tight layers stretch with the skin, loose ones swing. Time takes her layers off one by one, until only porcelain and gold are left in the moss. Shine earth on her, and they grow back.
+
+**Everything that moves is real 3D,** in the game and in the film, with the same people, the same materials and the same light. No flat pictures with a moving camera, ever.
+
 ## Priorities
 
 When two things fight for the same week, the one further left in this table wins.
 
 |  | MVP: ten minutes | MVP 2.0: thirty minutes | Version 1.0 | Later |
 | --- | --- | --- | --- | --- |
-| **Places** | The beach, with pieces of your body | The marsh, the bend, and one room in the fortress | Caves, the fallen city, the mountain, the whole fortress | Part 2 |
+| **Places** | The coast and the moss delta, with pieces of your body | The south and the west: six countries, and one room in the fortress | All fourteen countries, all thirty craters and what is under them, the whole fortress | Part 2 |
+| **The thread** | The living ring with three animals, and one thing that runs along it | From I to we, the gifts of the first six stops, demons that bite | All fifteen gifts, something slow, ancestors, your own giant body |  |
 | **Bodies** | Ant, mite, repair drone | Crab, pill bug, spider, beetle, dragonfly, turtle | Fish, squirrel, hawk, moth, your hand | Whatever evolves |
 | **Ways in** | Get eaten, shoot, attach to a leaf and a can | Attach to anything small | The string, copies of yourself |  |
 | **Falling** | The full death effect, seasons pass | Ages, all five elements, lost memories | Endless ages |  |
@@ -470,6 +542,8 @@ Now there is a whole run: the flight, the fall, the beach, the marsh, the bend, 
 ## Sprints
 
 Every sprint ends with something you can play and one test. One week each is my suggestion, and the group sets the real length below.
+
+![Twelve sprints](images/sprints.png)
 
 *Diagram: Twelve sprints, and two of them decide whether we go on (the twelve sprints and the test that ends each one)*
 
@@ -571,6 +645,18 @@ If an idea from our conversations is missing here, it got lost. Please add it.
 | Weather, day and night | Two of the things that change the six numbers | MVP |
 | Seeds, formulas, randomness, worlds that keep moving | How the world ages | MVP 2.0 |
 | There is always a path to advance | A robot walks every world before you do | MVP 2.0 |
+| A world a hundred times the size, with craters as systems of their own | The map: fourteen countries, thirty craters. In the atlas already, in the game next | MVP 2.0 |
+| The way up must not miss anything, like the seed jungle | Fifteen stops. Each one gives the thread something that another one needs | MVP 2.0 |
+| New and unique mechanics, because Kirby and others already take over bodies | You are the thread: the living ring, what runs along it, from I to we | MVP |
+| Six faculties, who eats whom, study instead of kill, thirty-six tricks | Six pieces of a broken mind. From the group’s own atlas page | MVP 2.0 |
+| Chips that are part of the body: ants, mites and all the others | Gold veins that grow out of a chip under amber, different in every animal | MVP |
+| Mech upgrades and bionic improvements that are assimilated into you | Every tower leaves a part, and it grows into your body. Lens, pump, burner and more | MVP |
+| Creatures of every country, and the ones with machine parts | In the atlas, each with what it can do alone and on your thread | MVP 2.0 |
+| Realistic bodies, wings, and every layer of clothing down to synthetic skin | Bodies, clothes and film. Time takes the layers off, earth light grows them back | MVP |
+| 3D and 2D maps of every world, above and below | The atlas, in five worlds | Done |
+| Reference sheets: characters, colors, powers, weapons, mech items, movement | The atlas to turn around in 3D, and the same as pictures in the repository | In progress |
+| A 60-second trailer and a 3-minute film, fully rendered in Blender | Ten shots are finished in full HD, out of the game’s own scenes | In progress |
+| Everything in one place, with every prompt and answer, to be built again from nothing | The repository: github.com/taylor-s-amarel/singular | Done |
 | Modules, controls, many agents side by side | The build plan | Done |
 | Materials, effects, sound and shapes as code | How it looks and sounds | MVP |
 | A film look, and storyboards from start to finish | The pictures every scene is measured against | In progress |

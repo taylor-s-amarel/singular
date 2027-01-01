@@ -1,6 +1,6 @@
 // gameshots.mjs [ids] [fps] [only n frames]: plays short pieces of the real game and hands them to Blender
-import { open } from './lib.mjs'; import fs from 'fs';
-const ROOT = process.env.SP_HOME ?? decodeURIComponent(new URL('..', import.meta.url).pathname).replace(/\/$/, '');
+import { fileURLToPath } from 'node:url'; import { open } from './lib.mjs'; import fs from 'fs';
+const ROOT = process.env.SP_HOME ?? fileURLToPath(new URL('..', import.meta.url)).replace(/[\\/]$/, '');
 const [, , ids = '', FPS = 24, max = 1e9] = process.argv, L = JSON.parse(fs.readFileSync(ROOT + '/film/edl.json')).filter(x => x.g && (!ids || ids.split(',').includes(x.id)));
 const { b, p, errs } = await open('/parts/index.html?test', { w: 320, h: 180 }); await p.waitForFunction('window.ready', null, { timeout: 120000 });
 await p.evaluate(() => {

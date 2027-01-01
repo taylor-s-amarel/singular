@@ -1,3 +1,4 @@
+// opens a page in a browser without a window. Every script here uses it
 import fs from 'fs'; fs.mkdirSync('/tmp', { recursive: true }); /* pictures land in /tmp (on Windows: C:\tmp) */ const NPM = '/opt/npm-tools/node_modules/playwright/index.mjs', { chromium } = await import(fs.existsSync(NPM) ? NPM : 'playwright'), CHROME = ['/usr/bin/google-chrome', process.env.CHROME].find(p => p && fs.existsSync(p)); // npm i playwright && npx playwright install chromium
 export async function open(url, o={}) {
   const b = await chromium.launch({ executablePath: CHROME, args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--enable-webgl','--no-sandbox','--autoplay-policy=no-user-gesture-required'] });

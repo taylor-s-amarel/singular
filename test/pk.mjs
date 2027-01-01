@@ -1,5 +1,0 @@
-import { open } from './lib.mjs'; const { b, p, errs } = await open('/chipped/index.html', { w: 480, h: 270 }); await p.waitForFunction('window.chipped?.ready', null, { timeout: 120000 }); await p.click('#play'); await p.waitForTimeout(1500);
-const st = async t => console.log(t, JSON.stringify(await p.evaluate('({paused:chipped.paused,shown:!document.getElementById("pause").hidden,focus:document.activeElement?.id})')));
-await p.evaluate('addEventListener("keydown",e=>console.warn("KEY "+e.code+" "+e.repeat+" "+chipped.paused),true)');
-await st('playing'); await p.keyboard.press('p'); await p.waitForTimeout(600); await st('P'); await p.keyboard.press('p'); await p.waitForTimeout(600); await st('P again'); await p.keyboard.press('Escape'); await p.waitForTimeout(600); await st('Esc'); await p.keyboard.press('Escape'); await p.waitForTimeout(600); await st('Esc again'); await p.keyboard.press('p'); await p.waitForTimeout(600); await st('P'); await p.click('#back'); await p.waitForTimeout(500); await st('back');
-console.log(errs.filter(e => !/GPU stall|404|KHR_parallel/.test(e)).join('\n')); await b.close();

@@ -1,4 +1,5 @@
-<!DOCTYPE html><meta charset="utf-8"><style>body{margin:0;background:#000}canvas{width:100vw;height:100vh;display:block}</style><canvas id="c"></canvas>
+<!DOCTYPE html><!-- the light in four colours -->
+<meta charset="utf-8"><style>body{margin:0;background:#000}canvas{width:100vw;height:100vh;display:block}</style><canvas id="c"></canvas>
 <script type="module">
 import { THREE, V3 } from '../src/engine/math.js'; import { View } from '../src/engine/view.js'; import { build, SPOT } from '../src/world/index.js'; import { U } from '../src/engine/mats.js'; import { MU, Moods } from '../src/engine/moods.js';
 try { const v = new View(document.getElementById('c'), 2); v.size(innerWidth, innerHeight, 1); const d = new Uint8Array(64 * 64 * 4).fill(210), t = new THREE.DataTexture(d, 64, 64, THREE.RGBAFormat); t.magFilter = t.minFilter = THREE.LinearFilter; t.needsUpdate = true; MU.tL.value = t; const P = await build(v); window.P = P; window.V = v; window.SPOT = SPOT; const M = window.M = new Moods(); v.p.fade = 0; U.uSee.value = 0; v.see = 0;

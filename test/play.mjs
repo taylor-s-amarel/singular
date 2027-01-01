@@ -1,2 +1,0 @@
-import { open } from './lib.mjs'; const { b, p, errs } = await open('/parts/index.html?test', { w: 960, h: 540 }); const t0 = Date.now(); await p.waitForFunction('window.ready', null, { timeout: 300000 }).catch(() => console.log('NOT READY')); console.log('ready', Date.now() - t0); await p.screenshot({ path: '/tmp/p0.png' });
-console.log([...new Set(errs)].filter(e => !/GPU stall|404|KHR_parallel/.test(e)).slice(0, 8).join('\n').slice(0, 5000)); await b.close();

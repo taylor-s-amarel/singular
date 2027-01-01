@@ -1,3 +1,4 @@
+# All characters side by side, in the same light
 import sys; sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__))); from photos import *; import develop
 ids = sys.argv[2].split(','); size = 480; T = []
 for id in ids:
