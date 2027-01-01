@@ -1,2 +1,3 @@
-import { build } from '/opt/npm-tools/node_modules/esbuild/lib/main.js';
-await build({ stdin:{ contents:"export * from 'three';", resolveDir:'/home/claude/test' }, bundle:true, format:'esm', minify:true, legalComments:'inline', target:'es2022', outfile:'/home/claude/chipped/lib/three.min.js' });
+// Packs three.js into one file for the games. npm install, then: node test/vend.mjs
+import fs from 'node:fs'; import { fileURLToPath } from 'node:url'; const ROOT = fileURLToPath(new URL('..', import.meta.url)), OLD = '/opt/npm-tools/node_modules/esbuild/lib/main.js', { build } = await import(fs.existsSync(ROOT + 'node_modules/esbuild') ? 'esbuild' : OLD);
+await build({ stdin:{ contents:"export * from 'three';", resolveDir: fs.existsSync(ROOT + 'node_modules/three') ? ROOT : ROOT + 'test' }, bundle:true, format:'esm', minify:true, legalComments:'inline', target:'es2022', outfile: ROOT + 'chipped/lib/three.min.js' }); for (const d of ['parts', 'island']) fs.copyFileSync(ROOT + 'chipped/lib/three.min.js', ROOT + d + '/lib/three.min.js');

@@ -1,7 +1,8 @@
 # packs the world for the browser: lib/world/{h,w,p}.bin (16 bit, predicted, gzip), land.webp, past.webp, mask.webp, biome.png
+import os, pathlib; HERE=pathlib.Path(__file__).resolve().parent; ROOT=HERE.parent; os.chdir(HERE); U=lambda p:(ROOT/p).as_uri() # works from any folder
 import numpy as np, gzip, os, subprocess, json
 from PIL import Image
-N=2048; O='/home/claude/parts/lib/world/'; os.makedirs(O,exist_ok=True)
+N=2048; O=str(ROOT/'parts/lib/world')+'/'; PAINT=str(HERE/('paint.exe' if os.name=='nt' else 'paint')); os.makedirs(O,exist_ok=True)
 rd=lambda d,n,t: np.fromfile(f'{d}/{n}',t)
 def enc(a,step,lo,name):
     q=np.clip(np.round((a-lo)/step),0,65535).astype(np.int32); p=q.copy(); p[1:,1:]=q[1:,1:]-(q[1:,:-1]+q[:-1,1:]-q[:-1,:-1]); p[0,1:]=q[0,1:]-q[0,:-1]; p[1:,0]=q[1:,0]-q[:-1,0]; z=((p<<1)^(p>>31)).astype(np.uint32).astype(np.uint16)
@@ -17,7 +18,7 @@ meta={'h':enc(h,.05,-80.,'h.bin'),'w':enc(np.where(w<-900,-50,w),.05,-50.,'w.bin
 Image.fromarray(b[::2,::2]).save(O+'biome.png',optimize=True)
 Image.fromarray(mk[...,[0,1,3]]).resize((1024,1024),Image.LANCZOS).save(O+'mask.webp',quality=84,method=6)
 for world,d,name in ((0,'out','land'),(4,'out0','past')):
-    subprocess.run(['./paint',d,str(world),'/tmp/al.rgb','0','0','1800','4096','flat'],check=True); im=Image.fromarray(np.fromfile('/tmp/al.rgb','u1').reshape(4096,4096,3))
+    subprocess.run([PAINT,d,str(world),'out/al.rgb','0','0','1800','4096','flat'],check=True); im=Image.fromarray(np.fromfile('out/al.rgb','u1').reshape(4096,4096,3))
     if name=='land': im.save(O+'land.webp',quality=82,method=6); im.resize((2048,2048),Image.LANCZOS).save(O+'land2.webp',quality=84,method=6)
     else: im.resize((2048,2048),Image.LANCZOS).save(O+'past.webp',quality=80,method=6)
 c=[list(map(float,l.split())) for l in open('out/craters.txt')]; meta['craters']=[[round(a,2),round(l,2)] for a,l in c]; json.dump(meta,open(O+'meta.json','w')); print({f:os.path.getsize(O+f)//1024 for f in sorted(os.listdir(O))})

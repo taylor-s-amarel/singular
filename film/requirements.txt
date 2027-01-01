@@ -1,0 +1,7 @@
+# Blender as a Python module. It only works with the Python it was made for: 3.13
+bpy==5.3.1
+numpy
+scipy
+pillow
+OpenEXR
+imageio-ffmpeg

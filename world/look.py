@@ -1,3 +1,5 @@
+# A quick picture of the land to look at while changing it. look.py [angle] [x z halfwidth]
+import os, pathlib; HERE=pathlib.Path(__file__).resolve().parent; ROOT=HERE.parent; os.chdir(HERE); U=lambda p:(ROOT/p).as_uri() # works from any folder
 import numpy as np, sys
 from PIL import Image
 N=2048; D='out/'; h=np.fromfile(D+'h.f32','<f4').reshape(N,N); w=np.fromfile(D+'w.f32','<f4').reshape(N,N); ao=np.fromfile(D+'ao.f32','<f4').reshape(N,N); c=(np.fromfile(D+'rgb.u8','u1').reshape(N,N,3)/255.)**2.2
@@ -7,4 +9,4 @@ img=c*(np.array([.30,.36,.44])+np.array([1.9,1.75,1.5])*s[...,None])*(ao[...,Non
 img=np.clip(img,0,1)**(1/2.2); a=float(sys.argv[1]) if len(sys.argv)>1 else 0
 im=Image.fromarray((img*255).astype('u1'))
 if len(sys.argv)>4: x,z,r=map(float,sys.argv[2:5]); k=N/3600; im=im.crop((int((x-r+1800)*k),int((z-r+1800)*k),int((x+r+1800)*k),int((z+r+1800)*k)))
-im.resize((1400,1400),Image.LANCZOS).save('/tmp/b.jpg',quality=92); print(h.min(),h.max(),wet.mean())
+im.resize((1400,1400),Image.LANCZOS).save('out/look.jpg',quality=92); print(h.min(),h.max(),wet.mean())

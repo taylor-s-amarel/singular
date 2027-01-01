@@ -41,3 +41,5 @@ Thumbs.db
 .venv/
 venv/
 /film/clips360/
+/film/clips/
+/film/bin/

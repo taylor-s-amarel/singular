@@ -1,7 +1,7 @@
 #!/bin/bash
 # eng.sh ids [cols]: quick engine previews on one sheet, /tmp/eng.jpg
-cd /home/claude/test; node boards.mjs $1 640 360 2>&1 | grep -E "ms$|!!|PAGEERROR|Error|NOT READY" | head -20
-/home/claude/film/v/bin/python -I - "$1" "${2:-3}" <<'PY'
+cd "$(dirname "$0")"; node boards.mjs $1 640 360 2>&1 | grep -E "ms$|!!|PAGEERROR|Error|NOT READY" | head -20
+${PY:-python3} - "$1" "${2:-3}" <<'PY'
 import sys; from PIL import Image
 n=sys.argv[1].split(','); c=min(int(sys.argv[2]),len(n)); W=Image.new('RGB',(640*c,360*((len(n)+c-1)//c)))
 for i,k in enumerate(n):

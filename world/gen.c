@@ -1,4 +1,4 @@
-// worldgen: makes the big world once. gcc -O3 -march=native -ffast-math gen.c -lm -o gen ; ./gen world.txt out/
+// worldgen: makes the big world once. build.py compiles and runs it: ./gen world.txt out ; ./gen world.txt out0 past (the land before the war)
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdint.h>
@@ -69,7 +69,7 @@ int main(int c,char**v){PAST=c>3;FILE*fp=fopen(v[1],"r");char t[32];while(fscanf
     int*src=malloc(NN*4),k=0;for(size_t o=0;o<NN;o++){if(A[o]<TH||H[o]<=.3f)continue;int x=o%N,y=o/N,top=1;for(int d=0;d<8&&top;d++){int i=x+DX[d],j=y+DY[d];if(i<0||j<0||i>=N||j>=N)continue;int p=j*N+i;if(rc[p]==(int)o&&A[p]>=TH)top=0;}if(top)src[k++]=o;}
     for(int a=1;a<k;a++){int s=src[a],b=a;while(b&&H[src[b-1]]<H[s]){src[b]=src[b-1];b--;}src[b]=s;} for(int s=0;s<k;s++){int o=src[s],n=0;while(n<19000){f x=-SZ/2+(o%N+.5f)*SZ/N,z=-SZ/2+(o/N+.5f)*SZ/N;P[n*4]=x;P[n*4+1]=z;P[n*4+2]=F[o];P[n*4+3]=clampf(.55f+.0062f*sqrtf(A[o]),1.1f,8.5f);n++;if(used[o]||rc[o]==o||H[o]<-1.5f)break;used[o]=1;o=rc[o];}if(n<14)continue;nr++;
       for(int it=0;it<5;it++)for(int i=1;i<n-1;i++)for(int w=0;w<4;w++)Q[i*4+w]=(P[(i-1)*4+w]+2*P[i*4+w]+P[(i+1)*4+w])/4,(void)0; /* smooth the staircase */ for(int it=0;it<9;it++){for(int i=1;i<n-1;i++)for(int w=0;w<2;w++)Q[i*4+w]=(P[(i-1)*4+w]+2*P[i*4+w]+P[(i+1)*4+w])/4;for(int i=1;i<n-1;i++)for(int w=0;w<2;w++)P[i*4+w]=Q[i*4+w];} f y=1e9;for(int i=0;i<n;i++){f hh=fminf(P[i*4+2],bil(H,N,(P[i*4]+SZ/2)*N/SZ-.5f,(P[i*4+1]+SZ/2)*N/SZ-.5f)+.3f)-.35f;y=fminf(y,hh);P[i*4+2]=fmaxf(y,-.2f);} carveLine(H,W,P,n);}
-    fprintf(stderr,"%d rivers\n",nr);FILE*rf=fopen("out/rivers.txt","w");fprintf(rf,"%d\n",nr);fclose(rf);}
+    fprintf(stderr,"%d rivers\n",nr);char rp[300];snprintf(rp,300,"%s/rivers.txt",v[2]);FILE*rf=fopen(rp,"w");if(rf){fprintf(rf,"%d\n",nr);fclose(rf);}}
   // ---- 5. lakes in the craters, level ground for the places with a story
   for(int q=1;q<nc;q++){if(C[q].level<-900)continue;int ci=(int)((C[q].x+SZ/2)*N/SZ),cj=(int)((C[q].z+SZ/2)*N/SZ),e=(int)(C[q].R*1.02f*N/SZ);for(int j=cj-e;j<=cj+e;j++)for(int i=ci-e;i<=ci+e;i++)if(i>=0&&j>=0&&i<N&&j<N&&hypotf(i-ci,j-cj)<=e){int o=j*N+i;if(H[o]<C[q].level+.25f&&(W[o]<C[q].level))W[o]=C[q].level;}}
   for(int q=0;q<ng;q++){f y=bil(H,N,(G[q].x+SZ/2)*N/SZ-.5f,(G[q].z+SZ/2)*N/SZ-.5f);(void)y;}

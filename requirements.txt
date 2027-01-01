@@ -1,0 +1,4 @@
+# for the world, the people and the sheets
+numpy
+scipy
+pillow

@@ -1,6 +1,6 @@
 # Makes the scene data small: numbers in 16 bits, each frame as the difference to the one before, shapes that scenes share only once.
 import os, sys, json, struct, hashlib, glob, numpy as np, lzma, zipfile, io
-SRC, DST = '/home/claude/film/anim/', '/home/claude/colab/share/'; T = {'float32': np.float32, 'uint32': np.uint32, 'uint16': np.uint16, 'uint8': np.uint8}
+HERE = os.path.dirname(os.path.abspath(__file__)); SRC, DST = os.path.dirname(HERE)+'/film/anim/', HERE+'/share/'; os.makedirs(DST, exist_ok=True); T = {'float32': np.float32, 'uint32': np.uint32, 'uint16': np.uint16, 'uint8': np.uint8}
 def rd(p):
     b = open(p, 'rb').read(); n = struct.unpack('<I', b[:4])[0]; h = json.loads(b[8:8+n]); return {k: np.frombuffer(b, T[t], c, 8+n+q) for k, (q, c, t) in h.items()}
 def planes(u): b = u.astype('<u2').tobytes(); a = np.frombuffer(b, np.uint8); return a[::2].tobytes()+a[1::2].tobytes()

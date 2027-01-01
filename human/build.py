@@ -1,6 +1,12 @@
 # MakeHuman base body (CC0) -> one small file with several people on the same mesh, a trimmed skeleton and weights
-import os as _os; ROOT = _os.environ.get('SP_HOME') or _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
-import numpy as np, json, collections, os, struct
+# python human/build.py : fetches the MakeHuman files it needs (about 110 MB, once), then writes parts/lib/people.bin and people.js. Needs git, numpy, scipy
+import os, sys, subprocess, base64; HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.environ.get('SP_HOME') or os.path.dirname(HERE); os.chdir(HERE)
+import numpy as np, json, collections, struct
+def fetch(rev='a8bc2d54ff0ac92e78ff71431b1023eda42bf482'): # the exact version these people were made from
+    if os.path.exists('mh/makehuman/data/3dobjs/base.obj'): return
+    g=lambda *a: subprocess.run(['git','-C','mh',*a],check=True); print('fetching MakeHuman'); os.makedirs('mh',exist_ok=True); g('init','-q'); subprocess.run(['git','-C','mh','remote','add','origin','https://github.com/makehumancommunity/makehuman.git']); g('fetch','-q','--depth','1','--filter=blob:none','origin',rev)
+    d='makehuman/data/'; g('checkout','-q',rev,'--',*[d+x for x in ['3dobjs/base.obj','rigs','animations/walks','poses/tpose.bvh']+['targets/'+t for t in 'armslegs breast cheek chin expression eyebrows eyes forehead head hip macrodetails mouth neck nose torso'.split()]],'LICENSE.ASSETS.md','LICENSE.md')
+fetch()
 B='mh/makehuman/data/'; T=B+'targets/macrodetails/'
 V=[];F=collections.defaultdict(list);g=None
 for l in open(B+'3dobjs/base.obj'):
@@ -149,3 +155,4 @@ for k,d in MORPH.items():
     d=d[used]*K; ix=np.where(np.abs(d).max(1)>1e-4)[0]; put('mi_'+k,ix.astype(np.uint16)); put('md_'+k,np.round(d[ix]*8000).clip(-32767,32767).astype(np.int16).ravel()); print('morph',k,len(ix),np.abs(d).max().round(2))
 h=json.dumps({'q':Q,'bones':order,'parent':parent,'joints':J,'parts':out,'n':len(used),'mq':8000,'lash':lg,'face':FACE,'walk':json.load(open('walk.json'))}).encode(); h+=b' '*((-len(h))%4)
 open(ROOT+'/parts/lib/people.bin','wb').write(struct.pack('<I',len(h))+h+b''.join(blobs)); print(os.path.getsize(ROOT+'/parts/lib/people.bin')//1024,'KB',len(order),'bones')
+b=open(ROOT+'/parts/lib/people.bin','rb').read(); open(ROOT+'/parts/lib/people.js','w').write('// Six people on one skeleton, packed. Made from the MakeHuman base body (CC0) by build.py\n'+'export default "'+base64.b64encode(b).decode()+'";\n') # the same as text, because some web hosts won't serve .bin

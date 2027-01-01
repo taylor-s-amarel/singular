@@ -1,4 +1,4 @@
-import fs from 'fs'; const NPM = '/opt/npm-tools/node_modules/playwright/index.mjs', { chromium } = await import(fs.existsSync(NPM) ? NPM : 'playwright'), CHROME = ['/usr/bin/google-chrome', process.env.CHROME].find(p => p && fs.existsSync(p)); // npm i playwright && npx playwright install chromium
+import fs from 'fs'; fs.mkdirSync('/tmp', { recursive: true }); /* pictures land in /tmp (on Windows: C:\tmp) */ const NPM = '/opt/npm-tools/node_modules/playwright/index.mjs', { chromium } = await import(fs.existsSync(NPM) ? NPM : 'playwright'), CHROME = ['/usr/bin/google-chrome', process.env.CHROME].find(p => p && fs.existsSync(p)); // npm i playwright && npx playwright install chromium
 export async function open(url, o={}) {
   const b = await chromium.launch({ executablePath: CHROME, args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--enable-webgl','--no-sandbox','--autoplay-policy=no-user-gesture-required'] });
   const c = await b.newContext({ viewport:{ width:o.w??1280, height:o.h??720 }, deviceScaleFactor:o.dpr??1, hasTouch:!!o.touch, isMobile:!!o.touch });

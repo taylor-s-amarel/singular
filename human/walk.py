@@ -1,4 +1,5 @@
 # the recorded walk -> directions of every limb, 13 steps of one cycle, in our axes (x her left, y up, z forward)
+import os; os.chdir(os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, json
 from bvh import load, fk
 J,D=load('mh/makehuman/data/animations/walks/walk1.bvh'); n={j['n']:i for i,j in enumerate(J)}

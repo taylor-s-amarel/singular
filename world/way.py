@@ -1,6 +1,7 @@
 # The way, walked over the real land: round the mountains, along the water, never straight over a cliff. Writes src/map/path.js
+import os, pathlib; HERE=pathlib.Path(__file__).resolve().parent; ROOT=HERE.parent; os.chdir(HERE); U=lambda p:(ROOT/p).as_uri() # works from any folder
 import numpy as np, json, subprocess, heapq, sys
-js="import {STOPS} from '/home/claude/parts/src/map/way.js'; console.log(JSON.stringify(STOPS.map(s=>({id:s.id,at:s.at,via:s.via}))))"
+js="import {STOPS} from '"+U('parts/src/map/way.js')+"'; console.log(JSON.stringify(STOPS.map(s=>({id:s.id,at:s.at,via:s.via}))))"
 ST=json.loads(subprocess.run(['node','--input-type=module','-e',js],capture_output=True,text=True,check=True).stdout)
 S=3600; N0=2048; h=np.fromfile('out/h.f32',np.float32).reshape(N0,N0); w=np.fromfile('out/w.f32',np.float32).reshape(N0,N0); b=np.fromfile('out/b.u8',np.uint8).reshape(N0,N0)
 K=4; N=N0//K; H=h.reshape(N,K,N,K).mean((1,3)); W=w.reshape(N,K,N,K).max((1,3)); HM=h.reshape(N,K,N,K).min((1,3)); cell=S/N
@@ -43,12 +44,12 @@ L=np.array(line); d=np.r_[0,np.cumsum(np.hypot(*np.diff(L,axis=0).T))]
 # smooth it, and put a point every 9 units
 T=np.arange(0,d[-1],4.); X=np.interp(T,d,L[:,0]); Z=np.interp(T,d,L[:,1]); g=np.exp(-.5*(np.arange(-9,10)/3.6)**2); g/=g.sum(); pad=lambda a:np.r_[np.full(9,a[0]),a,np.full(9,a[-1])]
 X=np.convolve(pad(X),g,'valid'); Z=np.convolve(pad(Z),g,'valid'); X=X[::2]; Z=Z[::2]; A=[int(round(d[i]/8)) for i in at]; A=[min(a,len(X)-1) for a in A]
-bi=json.loads(subprocess.run(['node','--input-type=module','-e',"import {BIOMES,CRATERS} from '/home/claude/parts/src/map/world.js'; console.log(JSON.stringify({b:BIOMES.map(b=>b.id),c:CRATERS.map(c=>[c.name,...c.at])}))"],capture_output=True,text=True).stdout)
+bi=json.loads(subprocess.run(['node','--input-type=module','-e',"import {BIOMES,CRATERS} from '"+U('parts/src/map/world.js')+"'; console.log(JSON.stringify({b:BIOMES.map(b=>b.id),c:CRATERS.map(c=>[c.name,...c.at])}))"],capture_output=True,text=True).stdout)
 seen={};
 for x,z in zip(X,Z): k=bi['b'][b[int((z/S+.5)*N0)%N0,int((x/S+.5)*N0)%N0]%14]; seen[k]=seen.get(k,0)+8
 hit=[c[0] for c in bi['c'] if np.hypot(X-c[1],Z-c[2]).min()<c[3]*1.02]; print(len(X),'points',round(d[-1]),'long'); print(seen); print('missing',[k for k in bi['b'] if k not in seen]); print(len(hit),'craters; not:',[c[0] for c in bi['c'] if c[0] not in hit])
-open('/home/claude/parts/src/map/path.js','w').write('// Made by world/way.py from way.js and the land: one point every eight units, and where on it each stop is.\nexport const PATH = '+json.dumps([[int(round(x)),int(round(z))] for x,z in zip(X,Z)],separators=(',',':'))+';\nexport const AT = '+json.dumps(A)+';\n')
+open(ROOT/'parts/src/map/path.js','w').write('// Made by world/way.py from way.js and the land: one point every eight units, and where on it each stop is.\nexport const PATH = '+json.dumps([[int(round(x)),int(round(z))] for x,z in zip(X,Z)],separators=(',',':'))+';\nexport const AT = '+json.dumps(A)+';\n')
 from PIL import Image, ImageDraw
-im=Image.open('/home/claude/parts/maps/today.webp').convert('RGB').resize((1600,1600)); dr=ImageDraw.Draw(im); q=1600/S; P=[((x+S/2)*q,(z+S/2)*q) for x,z in zip(X,Z)]; dr.line(P,fill=(30,18,6),width=9); dr.line(P,fill=(255,196,90),width=5)
+im=Image.open(ROOT/'parts/maps/today.webp').convert('RGB').resize((1600,1600)); dr=ImageDraw.Draw(im); q=1600/S; P=[((x+S/2)*q,(z+S/2)*q) for x,z in zip(X,Z)]; dr.line(P,fill=(30,18,6),width=9); dr.line(P,fill=(255,196,90),width=5)
 for k,a in enumerate(A): x,y=P[a]; dr.ellipse((x-13,y-13,x+13,y+13),fill=(255,196,90),outline=(20,12,4),width=3); dr.text((x-4 if k<9 else x-7,y-6),str(k+1),fill=(20,12,4))
-im.save('/tmp/way.jpg',quality=88)
+im.save('out/way.jpg',quality=88); print('picture: world/out/way.jpg')

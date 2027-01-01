@@ -1,4 +1,4 @@
-# every file a page needs: follows its imports. deps.py <entry.js> → json list for publish_files
+# Every file a page needs: follows its imports. tools/files.py <entry.js> [more files or folders] : prints them, and writes a list to OUT (or /tmp/files.json)
 import re,os,sys,json
 R=os.path.join(os.environ.get('SP_HOME') or os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'parts')+'/'; seen=[]
 def go(p):
