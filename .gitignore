@@ -1,0 +1,43 @@
+# what can be made again, or is too big
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
+/out/
+# the film: scene data, frames, Blender's own folder
+/film/anim/
+/film/tr/
+/film/tr360/
+/film/dump/
+/film/exr/
+/film/fin/
+/film/set/
+/film/clouds/
+/film/v/
+/film/venv/
+# the MakeHuman repository, fetched by human/build.py
+/human/mh/
+# the world generator's working files
+/world/out/
+/world/out0/
+/world/gen
+/world/paint
+/world/*.exe
+/world/*.png
+/world/al.rgb
+# packages for the GPU machine, made by colab/pack.mjs
+/colab/parts_/
+/colab/pkg/
+/colab/t/
+/colab/share/*.zip
+/colab/share/scenes.tar*
+/colab/*.zip
+/colab/*.bundle
+# throw-away notes
+/test/*.txt
+/test/three/
+.venv/
+venv/
+/film/clips360/

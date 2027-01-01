@@ -1,0 +1,5 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Boards</title><body style="margin:0;background:#000"><canvas id="c" style="position:fixed;inset:0;width:100%;height:100%"></canvas><script type="module">
+import { View } from '../src/engine/view.js'; import { build } from '../src/world/index.js'; import { Stage } from './stage.js'; import { V3, THREE } from '../src/engine/math.js';
+const v = new View(document.getElementById('c'), 2); v.size(innerWidth, innerHeight, 1); v.p.fade = 0; const P = await build(v), S = window.S = new Stage(v, P); window.P = P; window.V3 = V3; window.THREE = THREE; const { FRAMES } = await import('./all.js'); window.FRAMES = FRAMES;
+window.take = async id => { const f = FRAMES.find(f => f.id === id); S.clear(); const cam = await f.set(S); return S.shoot(cam); }; window.ready = 1;
+</script>

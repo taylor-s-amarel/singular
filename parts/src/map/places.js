@@ -1,0 +1,14 @@
+// Puts the wrecks where they fell, when you are close enough to see them.
+import { THREE, V3, rand, damp } from '../engine/math.js';
+import { CRATERS, WAYUP } from './world.js';
+import { FELL, gunTown, lostCity } from './fell.js';
+import { tower } from '../story/craft.js';
+import { makeCarrier } from '../world/sky.js';
+
+export function makePlaces(L) {
+  const root = new THREE.Group(), list = CRATERS.map((c, i) => ({ id: c.id, x: c.at[0], z: c.at[1], R: c.at[2], i, y: null, g: null, make: FELL[c.id], see: Math.max(700, c.at[2] * 7) })), gun = WAYUP.find(r => r.id === 'gun'); list.push({ id: 'gun', x: gun.at[0], z: gun.at[1], R: 60, i: 99, g: null, make: (g, R, H, r) => gunTown(g, H, r), see: 800 }); let t = 0;
+  const city = lostCity(); root.add(city); let once = null; // before the war: the first city stands where the Great Crater is now
+  const before = () => { const g = new THREE.Group(), r = rand(5); for (let i = 0; i < 21; i++) { const a = i * 2.4, d = 26 + Math.sqrt(i) * 46, x = 40 + Math.cos(a) * d, z = -430 + Math.sin(a) * d, h = 330 - d * .75 + 50 * r(), t = tower(15 - d * .022, h, { seed: i + 2, steps: 4 + i % 3, flutes: 10, deep: .5 }); t.position.set(x, L.H(x, z) + h * .55, z); g.add(t); } for (const [x, y, z, s, q] of [[-420, 640, -250, .5, .6], [520, 720, -120, .42, 2.3], [160, 760, -900, .5, 4], [-620, 560, 420, .36, 1.2], [700, 520, 620, .34, 5]]) { const c = makeCarrier(); c.scale.setScalar(s); c.position.set(x, y, z); c.rotation.y = q; g.add(c); } root.add(g); return g; };
+  return { root, list, city, follow(x, z, d) { const old = L.un.uPast.value > .98; if (old && !once) once = before(); if (once) once.visible = L.un.uPast.value > .5; city.visible = L.un.uPast.value < .5; for (const p of list) { const e = Math.hypot(p.x - x, p.z - z), want = e < p.see + d * .8 && d < (p.id === 'great' ? 3600 : 2100); if (want && !p.g && p.make) { const g = p.g = new THREE.Group(); let y = 0; if (p.id === 'great' || p.id === 'gun') y = L.H(p.x, p.z); else { y = 1e9; for (let i = 0; i < 40; i++) { const a = i * 2.4, r = p.R * .3 * Math.sqrt(i / 40); y = Math.min(y, L.H(p.x + Math.cos(a) * r, p.z + Math.sin(a) * r)); } y = Math.max(y, L.wet(p.x, p.z) > -900 ? L.wet(p.x, p.z) - 3 : y); } p.y = y; g.position.set(p.x, y, p.z); p.make(g, p.R, (a, b) => L.H(p.x + a, p.z + b) - y, rand(p.i * 77 + 9)); root.add(g); } if (p.g) { p.g.visible = want && L.un.uPast.value < .5; if (!want && e > p.see * 2 + d) { root.remove(p.g); p.g.traverse(o => o.geometry?.dispose()); p.g = null; } } } },
+    update(dt, still) { t += dt * (still ? 0 : 1); const a = t * .012 - .8; city.position.set(Math.cos(a) * 1180, 760 + 20 * Math.sin(t * .2), Math.sin(a) * 1060 - 60); city.rotation.y = -a; for (const p of list) if (p.g?.userData.spin) p.g.userData.spin.rotation.z += dt * .5 * (still ? 0 : 1); } };
+}

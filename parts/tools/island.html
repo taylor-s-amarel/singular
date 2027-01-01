@@ -1,0 +1,11 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Island</title><style>body{margin:0;background:#111;overflow:hidden}canvas{width:100vw;height:100vh;display:block}</style><canvas id="c"></canvas>
+<script type="importmap">{"imports":{"three":"../lib/three.min.js"}}</script>
+<script type="module">
+import { THREE, V3, col } from '../src/engine/math.js'; import { View } from '../src/engine/view.js'; import { U } from '../src/engine/mats.js'; import { makeIsland } from '../src/map/island.js'; import { paintSky } from '../src/story/craft.js';
+const v = new View(document.getElementById('c'), 2), s = v.scene; v.size(innerWidth, innerHeight, 1); v.mirrorOn = false; v.p.fade = 0; v.p.blur = 0; v.r.localClippingEnabled = true; U.uSee.value = 0; U.uLp.value.w = 0;
+const sun = new V3(-.55, .62, .50).normalize(); U.uSunDir.value.copy(sun); const sky = paintSky(v, 'dawn', sun, 2048); s.add(sky.mesh); s.environment = sky.env; window.sky = sky; v.sun.intensity = 4.2; v.sky.intensity = .85; s.environmentIntensity = .7; U.uFogDen.value = .0006; U.uFogFall.value = .004; U.uFogCol.value.set('#9db8c0'); U.uFogSun.value.set('#ffe0b0'); U.uSunCol.value.set('#ffe2b8');
+const I = window.I = makeIsland(); s.add(I.root); window.v = v; window.U = U; window.THREE = THREE; console.log('built', I.ms, JSON.stringify(I.root.userData.count));
+const S = v.sun; v.shadow = 4096; S.shadow.mapSize.set(4096, 4096); Object.assign(S.shadow.camera, { left: -180, right: 180, top: 180, bottom: -180, near: 1, far: 700 }); S.shadow.bias = -.0006; S.shadow.normalBias = .5; S.shadow.camera.updateProjectionMatrix(); S.target.position.set(0, 20, 0); S.position.copy(S.target.position).addScaledVector(sun, 320); S.target.updateMatrixWorld();
+window.cam = (az, el, d, at = [0, 25, 0], fov = 32) => { const C = v.cam; C.position.set(at[0] + Math.sin(az) * Math.cos(el) * d, at[1] + Math.sin(el) * d, at[2] + Math.cos(az) * Math.cos(el) * d); C.lookAt(...at); C.fov = fov; C.near = 1; C.far = 4000; C.updateProjectionMatrix(); C.updateMatrixWorld(true); v.render(); };
+window.go = t => { for (let i = 0; i < t * 20; i++) { U.uTime.value += .05; I.update(.05); } }; go(2); cam(.1, .55, 420); window.ready = 1;
+</script>

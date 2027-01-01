@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chipped</title>
+<meta name="claude:search" content="Chipped is a 3D story adventure game played in the browser. You are a fallen ruler reduced to a computer chip, jumping between bodies: a flyer, a fox, an old road machine, a heron and a giant stone colossus. In each one you either force control or match its pulse until it lets you in, then choose how the story ends on a mountain. Low-poly painted landscapes, music that grows as you play, keyboard, touch and gamepad controls.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<style>
+@font-face{font-family:Familjen;src:url(lib/familjen.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--you:#ff4b2b;--them:#a9f5d8;--both:#ffd98a;--ink:#fff4e6;--dark:#17110f}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{background:#8f6f66;color:var(--ink);font:500 17px/1.45 Familjen,"Segoe UI",system-ui,sans-serif;color-scheme:dark;user-select:none;-webkit-user-select:none;touch-action:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;outline:none}#hud{pointer-events:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;touch-action:manipulation}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--both);outline-offset:3px;border-radius:6px}
+kbd{font:600 .84em/1 Familjen,system-ui,sans-serif;display:inline-block;padding:.3em .55em .32em;border-radius:.42em;vertical-align:.08em;color:var(--dark);background:var(--them);box-shadow:0 .16em 0 #4f8f7c;margin:0 .1em}
+kbd.e{background:var(--you);color:#fff;box-shadow:0 .16em 0 #9c2410}kbd.n{background:#f4e7d6;box-shadow:0 .16em 0 #a08f7d}
+[hidden]{display:none!important}
+#say,#goal,#name{position:fixed;pointer-events:none;text-shadow:0 1px 2px #0009,0 2px 18px #000a}
+#say{left:50%;bottom:calc(9vh + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(92vw,40rem);text-align:center;font-size:clamp(18px,2.1vw,25px);line-height:1.34;text-wrap:balance}
+#say p{opacity:0;transition:opacity .45s}#say p.on{opacity:1}#say .ask{margin-top:.5em;font-size:.84em}
+#goal{left:max(20px,env(safe-area-inset-left,0px));top:calc(16px + env(safe-area-inset-top,0px));font-size:16px;opacity:0;transition:opacity .5s;max-width:62vw}#goal.on{opacity:1}
+#goal b{display:inline-flex;gap:5px;margin-left:8px;vertical-align:-1px}#goal i{width:11px;height:11px;border:2px solid var(--both);transform:rotate(45deg) scale(.8)}#goal i.got{background:var(--both)}
+#name{inset:0;display:grid;place-content:center;text-align:center;font-weight:700;font-size:clamp(32px,5.4vw,60px);line-height:1.05;opacity:0;transition:opacity .9s;padding:0 6vw;text-wrap:balance}#name.on{opacity:1}#name small{display:block;font-weight:500;font-size:clamp(16px,1.8vw,20px);line-height:1.4;margin-top:.7em;opacity:.9}
+#menu,#pause,#end{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,2.4vh,26px);padding:max(5vh,20px) max(6vw,22px);transition:opacity .6s}
+#menu{background:linear-gradient(90deg,#2c1a1eb8,#2c1a1e4d 46%,#2c1a1e00 72%)}#pause{background:#1c1214d9;align-items:flex-start;overflow:auto}#end{background:linear-gradient(0deg,#140d0ef2,#140d0e8c 60%,#140d0e4d);justify-content:flex-end}
+#menu.off,#end.off{opacity:0;pointer-events:none}
+h1{line-height:0}h1 svg{width:min(74vw,520px);height:auto;overflow:visible}h1 path{fill:none;stroke:var(--ink);stroke-width:18}h1 .bit{fill:var(--you);stroke:none}
+h2{font-size:clamp(32px,4.4vw,46px);line-height:1.05;font-weight:700;text-wrap:balance}
+#menu>p,#end>p{max-width:27em;font-size:clamp(17px,1.7vw,20px);text-wrap:pretty}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.go{min-height:50px;padding:0 26px;border-radius:9px 0 9px 9px;background:var(--you);color:#fff;font-weight:700;font-size:19px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%)}
+.go:hover{background:#ff6547}.alt{min-height:50px;padding:0 20px;border-radius:9px;background:#fff4e62b;font-weight:600}.alt:hover{background:#fff4e645}.alt[aria-pressed=true]{background:var(--ink);color:var(--dark)}
+.how{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;opacity:.95}
+.set{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 18px;align-items:center;width:min(100%,30rem)}.set input[type=range]{width:100%;accent-color:var(--you);height:32px}
+#tally{display:flex;flex-wrap:wrap;gap:10px 34px;font-size:16px}#tally b{display:block;font-size:30px;line-height:1.1}
+#pad{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(22px + env(safe-area-inset-bottom,0px));display:flex;align-items:flex-end;gap:14px}
+#pad button{width:86px;height:86px;border-radius:50%;font-weight:700;font-size:16px;color:var(--dark);background:#a9f5d8cc;touch-action:none}#pad #bE{width:72px;height:72px;background:#ff4b2bd9;color:#fff}#pad .down{filter:brightness(1.3);transform:scale(.94)}
+#stick{position:fixed;left:0;top:0;width:0;height:0;pointer-events:none}#stick::before{content:"";position:absolute;left:-56px;top:-56px;width:112px;height:112px;border-radius:50%;border:2px solid #fff4e666;background:#0002}#stick span{position:absolute;left:-26px;top:-26px;width:52px;height:52px;border-radius:50%;background:#fff4e699}
+#mpause{position:fixed;right:max(14px,env(safe-area-inset-right,0px));top:calc(10px + env(safe-area-inset-top,0px));width:46px;height:46px;border-radius:12px;background:#17110f66;display:grid;place-content:center}#mpause::before{content:"";width:14px;height:16px;border:solid var(--ink);border-width:0 5px}
+@media(max-width:700px),(max-height:520px){#say{bottom:calc(140px + env(safe-area-inset-bottom,0px));font-size:18px}#goal{font-size:15px}}
+@media(max-width:700px) and (min-height:521px){#menu{justify-content:flex-start;padding-top:max(9vh,64px);background:linear-gradient(180deg,#2c1a1ed9,#2c1a1e99 42%,#2c1a1e00 60%)}}
+@media(max-height:520px){#say{bottom:calc(18px + env(safe-area-inset-bottom,0px));width:min(56vw,34rem)}#pad button{width:74px;height:74px}#pad #bE{width:62px;height:62px}#menu,#pause,#end{gap:12px;padding-block:14px}h1 svg{width:min(46vw,360px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="The game"></canvas><canvas id="hud"></canvas>
+<div id="goal" role="status"></div><div id="name"></div><div id="say" aria-live="polite"></div>
+<div id="stick" hidden><span></span></div>
+<div id="pad" hidden><button id="bE" type="button">Send</button><button id="bA" type="button">Act</button></div>
+<button id="mpause" type="button" aria-label="Pause" hidden></button>
+
+<main id="menu">
+  <h1 aria-label="Chipped"><svg viewBox="0 0 500 112" role="img" aria-hidden="true"><path d="M62 15H20L9 26V86L20 97H62M87 6V106M131 6V106M87 56H131M165 6V106M199 106V15H232L243 26V52L232 63H199M277 106V15H310L321 26V52L310 63H277M408 15H355V97H408M355 56H400M433 97V15H452M433 97H466L477 86V44"/><path class="bit" d="M468 4H482L492 14V32H468Z"/></svg></h1>
+  <p>You ruled from the sky. Then somebody shot you down, and all that's left is your chip. To get home you'll need other people's bodies. Some will let you in, if you ask.</p>
+  <div class="row"><button class="go" id="play" type="button" disabled>Loading</button><button class="alt" id="resume" type="button" hidden>Continue</button><button class="alt" id="mute" type="button" aria-pressed="false">Sound on</button><claude-share hidden><button class="alt" type="button">Share</button></claude-share></div>
+  <div class="how" id="how"></div>
+</main>
+
+<section id="pause" hidden>
+  <h2>Paused</h2>
+  <div class="row"><button class="go" id="back" type="button">Keep playing</button><button class="alt" id="mute2" type="button" aria-pressed="false">Sound on</button><button class="alt" id="ease" type="button" aria-pressed="false">Easier timing</button><button class="alt" id="calm" type="button" aria-pressed="false">Less shake</button><claude-share hidden><button class="alt" type="button">Share</button></claude-share></div>
+  <div class="set"><label for="sens">Look speed</label><input id="sens" type="range" min=".3" max="2.4" step=".1" value="1"></div>
+  <p>Jump to a part</p><div class="row" id="parts"></div>
+  <div class="how" id="how2"></div>
+</section>
+
+<section id="end" class="off" hidden><h2 id="endT"></h2><p id="endP"></p><div id="tally"></div><div class="row"><button class="go" id="again" type="button"></button><button class="alt" id="fresh" type="button">Start from the beginning</button></div></section>
+
+<script type="module">
+import('./js/main.js').catch(e => { console.error(e); const b = document.getElementById('play'); b.textContent = 'Could not start'; document.querySelector('#menu>p').textContent = "The game couldn't load. It needs a browser with WebGL 2: try a current Chrome, Edge, Firefox or Safari, then reload the page."; });
+</script>
+</body>
+</html>
