@@ -24,8 +24,13 @@ if not shutil.which('ffmpeg'):
     try: import imageio_ffmpeg; d = HERE/'bin'; d.mkdir(exist_ok=True); f = d/('ffmpeg.exe' if os.name == 'nt' else 'ffmpeg'); f.exists() or shutil.copy(imageio_ffmpeg.get_ffmpeg_exe(), f); os.environ['PATH'] = str(d)+os.pathsep+os.environ['PATH']
     except ImportError: sys.exit('ffmpeg is missing. Install it, or run: pip install imageio-ffmpeg')
 def up(script, port): # a small server, only while we need it
-    with socket.socket() as s:
-        if s.connect_ex(('127.0.0.1', port)) == 0: return None
+    with socket.socket() as s: busy = s.connect_ex(('127.0.0.1', port)) == 0
+    if busy:
+        import urllib.request
+        try: where = urllib.request.build_opener(urllib.request.ProxyHandler({})).open(f'http://127.0.0.1:{port}/__root', timeout=5).read().decode()
+        except OSError: where = '?'
+        if os.path.exists(where) and os.path.samefile(where, ROOT): return None
+        sys.exit(f'Port {port} is used by something else ({where}). Stop that first, then try again.')
     p = subprocess.Popen(['node', str(ROOT/'test'/script)], cwd=ROOT/'test'); time.sleep(1.5); return p
 def scenes():
     L = [x for x in (up('srv.mjs', 8123), up('save2.mjs', 8125)) if x]

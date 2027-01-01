@@ -7,4 +7,4 @@ Two helpers for machines without a browser:
 - `packscene.py` makes the scene data small, so it can be copied: about 120 MB for all ten shots.
 - `film/py/unpack.py <folder>` turns it back into what the renderer reads.
 
-`share/next.sh` is the little worker we used while the first version rendered: it watches a folder for new jobs and runs each one once.
+`next.sh` is the little worker we used while the first version rendered: it watches a folder for new jobs and runs each one once.

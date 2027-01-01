@@ -27,12 +27,11 @@ Thumbs.db
 /world/*.exe
 /world/*.png
 /world/al.rgb
-# packages for the GPU machine, made by colab/pack.mjs
+# packages for the GPU machine, made by colab/packscene.py
 /colab/parts_/
 /colab/pkg/
 /colab/t/
-/colab/share/*.zip
-/colab/share/scenes.tar*
+/colab/share/
 /colab/*.zip
 /colab/*.bundle
 # throw-away notes
