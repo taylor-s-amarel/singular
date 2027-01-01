@@ -1,0 +1,11 @@
+// kinds.mjs "gull,hare" [out] [az] [el]: a sheet with each of them, plain and with its machine. Without names: everybody there is. Pictures go to /tmp/kinds_0.jpg and on
+import { open } from './lib.mjs'; import { execFileSync } from 'node:child_process'; import fs from 'node:fs'; const [, , ks = '', out = '/tmp/kinds', az = .75, el = .32] = process.argv, W = 480, H = 360; const { b, p, errs } = await open('/parts/tools/creature.html?k=ant', { w: W, h: H }); await p.waitForFunction('window.ready', null, { timeout: 90000 }).catch(() => {}); const all = ks ? ks.split(',') : await p.evaluate(async () => Object.keys((await import('/parts/src/creatures/all.js')).MAKE)); const bad = () => { const e = [...new Set(errs)].filter(e => !/GPU stall|404|favicon/.test(e)); errs.length = 0; return e.slice(0, 2).join(' ').slice(0, 700); }; bad(); const L = []; let n = 0; fs.rmSync('/tmp/kn', { recursive: true, force: true }); fs.mkdirSync('/tmp/kn', { recursive: true });
+const one = process.env.ONE; for (const k of all) for (const m of one ? [0] : [0, 1]) { try { const q = await p.evaluate(([k, m, az, el]) => { const t0 = performance.now(); show(k, { look: m ? { mech: 1 } : {}, k: .6, t: 1.3 }); const s = fit(az, el), i = window.M; let tri = 0; i.root.traverse(o => { if (o.isMesh) tri += (o.geometry.index?.count ?? o.geometry.attributes.position.count) / 3 * (o.count ?? 1); }); return [s.join('x'), Math.round(tri), Math.round(performance.now() - t0)]; }, [k, m, +az, +el]); await p.screenshot({ path: `/tmp/kn/${String(n++).padStart(3, '0')}.jpg`, type: 'jpeg', quality: 90 }); console.log(k, m, ...q, bad()); L.push(k + (m ? ' mech' : '')); } catch (e) { console.log(k, m, 'FAILED', String(e).slice(0, 300), bad()); } }
+fs.writeFileSync('/tmp/kn/names.json', JSON.stringify(L)); await b.close(); execFileSync('python3', ['-c', `
+import json; from PIL import Image, ImageDraw
+L=json.load(open('/tmp/kn/names.json')); C=6; R=6; W,H=${W},${H}
+for s in range(0,len(L),C*R):
+    q=L[s:s+C*R]; I=Image.new('RGB',(W*C,H*((len(q)+C-1)//C)))
+    for i,n in enumerate(q): I.paste(Image.open('/tmp/kn/%03d.jpg'%(s+i)),((i%C)*W,(i//C)*H)); ImageDraw.Draw(I).text(((i%C)*W+10,(i//C)*H+8),n,fill='#fff',font_size=22)
+    I.save('${out}_%d.jpg'%(s//(C*R)),quality=86)
+`]); process.exit(0);

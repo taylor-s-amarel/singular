@@ -4,7 +4,7 @@ Every page made in Claude for this project, and its files in this repository. Th
 
 | Artifact | What it is | In this repository |
 | --- | --- | --- |
-| [Small Parts](https://claude.ai/artifact/MqV1Xy7pwSFcFNjbfDr1ym) | The game. One region is playable | [`parts/index.html`](../parts/index.html) |
+| [Small Parts, the first region](https://claude.ai/artifact/MqV1Xy7pwSFcFNjbfDr1ym) | One place in detail, playable | [`parts/index.html`](../parts/index.html) |
 | [Small Parts: the atlas](https://claude.ai/artifact/5ZmCUs4txWjamXFgQDQeLx) | The big world, the way up, creatures, machines, people, design | [`parts/atlas.html`](../parts/atlas.html) |
 | [Chipped](https://claude.ai/artifact/RWqfoh7myEazjujUK5EeNX) | The first game, finished | [`chipped/index.html`](../chipped/index.html) |
 | Small Parts world maps | The first, small island as a 3D map, and 50 flat maps of it. Made in Claude Duet | [`island/index.html`](../island/index.html) |

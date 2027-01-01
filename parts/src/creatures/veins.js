@@ -3,18 +3,18 @@
 // it goes red when a demon is in there, and it takes the colour of whatever the body has taken in.
 import { THREE, V3, Quat, TAU, col, clamp, lerp, smooth, rand, damp } from '../engine/math.js';
 import { surf, glow, halo } from '../engine/mats.js';
-import { KIT, fuse, ball, cyl, box, loft, mesh, seen, group, tint } from '../engine/kit.js';
+import { KIT, fuse, ball, cyl, box, loft, mesh, seen, group, tint, taped, tapedRay } from '../engine/kit.js';
 
 export const GOLD = '#ffc45a', SICK = '#ff3b26';
 const _a = new V3(), _b = new V3(), _c = new V3(), _d = new V3(), _e = new V3(), _q = new Quat(), UP = new V3(0, 1, 0);
 
 // ---- the outside of a shape, asked with a ray from far away
 export function hull(...geos) {
-  const T = []; for (const g of geos) { const p = g.attributes.position, ix = g.index, n = ix ? ix.count : p.count; for (let i = 0; i < n; i += 3) for (let k = 0; k < 3; k++) { const v = ix ? ix.getX(i + k) : i + k; T.push(p.getX(v), p.getY(v), p.getZ(v)); } } const A = Float32Array.from(T);
-  return (o, d, out, nor) => { let best = 1e9, f = -1; for (let i = 0; i < A.length; i += 9) { const ax = A[i], ay = A[i + 1], az = A[i + 2], ex = A[i + 3] - ax, ey = A[i + 4] - ay, ez = A[i + 5] - az, gx = A[i + 6] - ax, gy = A[i + 7] - ay, gz = A[i + 8] - az, px = d.y * gz - d.z * gy, py = d.z * gx - d.x * gz, pz = d.x * gy - d.y * gx, det = ex * px + ey * py + ez * pz; if (Math.abs(det) < 1e-10) continue; const tx = o.x - ax, ty = o.y - ay, tz = o.z - az, u = (tx * px + ty * py + tz * pz) / det; if (u < -1e-4 || u > 1.0001) continue; const qx = ty * ez - tz * ey, qy = tz * ex - tx * ez, qz = tx * ey - ty * ex, v = (d.x * qx + d.y * qy + d.z * qz) / det; if (v < -1e-4 || u + v > 1.0001) continue; const t = (gx * qx + gy * qy + gz * qz) / det; if (t > 0 && t < best) { best = t; f = i; if (nor) nor.set(ey * gz - ez * gy, ez * gx - ex * gz, ex * gy - ey * gx); } } if (f < 0) return false; out.copy(d).multiplyScalar(best).add(o); if (nor) { nor.normalize(); if (nor.dot(d) > 0) nor.negate(); } return true; };
+  let A = null; const fill = () => { const T = []; for (const g of geos) { const p = g.attributes.position, ix = g.index, n = ix ? ix.count : p.count; for (let i = 0; i < n; i += 3) for (let k = 0; k < 3; k++) { const v = ix ? ix.getX(i + k) : i + k; T.push(p.getX(v), p.getY(v), p.getZ(v)); } } A = Float32Array.from(T); };
+  return (o, d, out, nor) => { if (!A) fill(); let best = 1e9, f = -1; for (let i = 0; i < A.length; i += 9) { const ax = A[i], ay = A[i + 1], az = A[i + 2], ex = A[i + 3] - ax, ey = A[i + 4] - ay, ez = A[i + 5] - az, gx = A[i + 6] - ax, gy = A[i + 7] - ay, gz = A[i + 8] - az, px = d.y * gz - d.z * gy, py = d.z * gx - d.x * gz, pz = d.x * gy - d.y * gx, det = ex * px + ey * py + ez * pz; if (Math.abs(det) < 1e-10) continue; const tx = o.x - ax, ty = o.y - ay, tz = o.z - az, u = (tx * px + ty * py + tz * pz) / det; if (u < -1e-4 || u > 1.0001) continue; const qx = ty * ez - tz * ey, qy = tz * ex - tx * ez, qz = tx * ey - ty * ex, v = (d.x * qx + d.y * qy + d.z * qz) / det; if (v < -1e-4 || u + v > 1.0001) continue; const t = (gx * qx + gy * qy + gz * qz) / det; if (t > 0 && t < best) { best = t; f = i; if (nor) nor.set(ey * gz - ez * gy, ez * gx - ex * gz, ex * gy - ey * gx); } } if (f < 0) return false; out.copy(d).multiplyScalar(best).add(o); if (nor) { nor.normalize(); if (nor.dot(d) > 0) nor.negate(); } return true; };
 }
 // around a body that lies along z: an angle (0 = on top, positive = its left) and a place along it
-export const barrel = (hit, axis = () => [0, 0], far = 5) => (a, z, out, nor) => { const [x, y] = axis(z); _d.set(Math.sin(a), Math.cos(a), 0); _e.set(x, y, z).addScaledVector(_d, far); return hit(_e, _d.negate(), out, nor); };
+export const barrel = (hit, axis = () => [0, 0], far = 5) => tapedRay((a, z, out, nor) => { const [x, y] = axis(z); _d.set(Math.sin(a), Math.cos(a), 0); _e.set(x, y, z).addScaledVector(_d, far); return hit(_e, _d.negate(), out, nor); });
 
 // ---- one vein: flat underneath, round on top, lying on the skin
 function vein(P, N, r, s0, L) { // P points, N normals, r(t) radius, s0 how far the pulse has come
@@ -28,13 +28,13 @@ function dot(p, n, r, s, L) { // where a wire ends, a small gold bead
 function pour(L) { const P = [], N = [], S = [], C = [], I = []; let o = 0; for (const q of L) { P.push(...q.pos); N.push(...q.nor); S.push(...q.sh); C.push(...q.cl); for (const i of q.ix) I.push(i + o); o += q.pos.length / 3; } const g = new THREE.BufferGeometry(), A = (k, a, n) => g.setAttribute(k, new THREE.Float32BufferAttribute(a, n)); A('position', P, 3); A('normal', N, 3); A('shade', S, 1); A('color', C, 3); g.setIndex(I); return g; }
 
 // ---- where the wires go. A wire is a list of [angle, place] stops; it runs straight, turns at a slant like a printed wire, and softens like a root
-export function wires(on, list, o = {}) {
+export const wires = taped(function (on, list, o = {}) {
   const L = [], r = rand(o.seed ?? 4), R = o.r ?? .016, ends = []; const run = (stops, s0, k, deep) => { // stops → a slanted path → points on the skin
     const Q = []; for (let i = 0; i < stops.length - 1; i++) { const [a0, z0] = stops[i], [a1, z1] = stops[i + 1], da = a1 - a0, dz = z1 - z0, w = o.w ?? .5, sl = Math.min(Math.abs(dz), Math.abs(da) * w) * Math.sign(dz || 1); Q.push([a0, z0]); if (Math.abs(da) > .02 && Math.abs(dz) > Math.abs(sl) * 1.15) { const f = .25 + .5 * r(), zm = z0 + (dz - sl) * f; Q.push([a0, zm], [a1, zm + sl]); } } Q.push(stops.at(-1)); const c = new THREE.CatmullRomCurve3(Q.map(([a, z]) => new V3(a * (o.w ?? .5), 0, z)), false, 'catmullrom', .32), len = c.getLength(), n = Math.max(6, Math.round(len / (o.step ?? .055))), P = [], N = []; for (let i = 0; i <= n; i++) { const q = c.getPointAt(i / n, _c), p = new V3(), m = new V3(); if (on(q.x / (o.w ?? .5), q.z, p, m)) { P.push(p); N.push(m); } } if (P.length < 4) return s0;
     for (let k = 0; k < 2; k++) for (let i = 1; i < N.length - 1; i++) N[i].add(N[i - 1]).add(N[i + 1]).normalize(); const q0 = R * k, end = vein(P, N, t => q0 * (1 - .62 * t), s0, L); if (deep < 3) { dot(P.at(-1), N.at(-1), q0 * (deep ? 1.25 : 1.6), end, L); ends.push({ p: P.at(-1).clone(), n: N.at(-1).clone(), s: end }); }
     if (deep < 2) { const m = (o.twigs ?? 2) - deep; for (let i = 0; i < m; i++) if (r() < .8) { const f = .25 + .65 * r(), j = Math.floor(f * (Q.length - 1)), u = f * (Q.length - 1) - j, A = Q[j], B = Q[Math.min(Q.length - 1, j + 1)], a = lerp(A[0], B[0], u), z = lerp(A[1], B[1], u), s = r() < .5 ? -1 : 1, l = (.10 + .22 * r()) * (o.size ?? 1), d = Math.sign((stops.at(-1)[1] - stops[0][1]) || 1); run([[a, z], [a + s * l * .8 / (o.w ?? .5) * .6, z + d * l * .5], [a + s * l * .9 / (o.w ?? .5) * .6, z + d * l * 1.25]], lerp(s0, end, f), k * .62, deep + 1); } } return end; };
   for (const w of list) run(w.to ?? w, w.s ?? 0, w.k ?? 1, w.plain ? 3 : 0); return { g: pour(L), ends };
-}
+});
 
 // ---- the chip itself, set into the body: a swollen lip of shell, the old chip, a drop of amber over it
 export function heart(size, skinMat, tone, V) {

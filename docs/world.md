@@ -1,6 +1,6 @@
 # The world in words
 
-Made by `npm run book` from the same files the game and the atlas read, so it is always up to date. 14 countries, 30 craters, 15 stops on the way up, 25 creatures, 19 weapons and machines.
+Made by `npm run book` from the same files the game and the atlas read, so it is always up to date. 14 countries, 30 craters, 15 stops on the way up, 49 creatures, 33 weapons and machines.
 
 ![The whole land today](../parts/maps/today.webp)
 
@@ -639,7 +639,8 @@ Warm surf, black rock, tide pools that glow at night. Salt haze.
 | Sea slug | Steals the weapons of what it eats |
 | Gull | The first thing that is bigger than everything |
 | **Crab in a turret shell** (with machine parts) | Its house still has a gun in it |
-| **Anchor snail** (with machine parts) | Winds itself up a cliff on its own chain |
+| **Lantern crab** (with machine parts) | Two ship’s lanterns for eyes |
+| **Crane strider** (with machine parts) | Stands in the tide and fishes for what fell |
 
 ### The moss delta
 
@@ -659,6 +660,7 @@ Still water, moss as deep as a house, mushrooms with lights under them. Green fo
 | **Cutter ant** (with machine parts) | Two lasers that grew into horns |
 | **Lamp mite** (with machine parts) | You can see its thoughts |
 | **Pump frog** (with machine parts) | Spits water like a fire hose |
+| **Piston nymph** (with machine parts) | Bites through a bolt |
 
 ### The one forest
 
@@ -676,8 +678,9 @@ Every tree is the same tree. Roots pass light to each other. Gold dust in the su
 | Jumping spider | Sees a landing before it jumps |
 | Hedgehog | A wall with a nose |
 | **Saw beetle** (with machine parts) | Its jaws still turn |
-| **Cable squirrel** (with machine parts) | A tail of copper, good for one shock |
-| **Web spider with a spool** (with machine parts) | Its thread carries a current |
+| **Stinger squirrel** (with machine parts) | A scorpion’s tail, as a third hand |
+| **Lightning hedgehog** (with machine parts) | Hums before a storm |
+| **Spool spider** (with machine parts) | Its thread is copper and a kilometer long |
 
 ### The fungus country
 
@@ -712,6 +715,8 @@ Red walls in layers, roots that became bridges, rivers far below. Wind with a vo
 | Goat | Knows every ledge |
 | **Rail skink** (with machine parts) | Runs on two old rails, and throws sparks |
 | **Kite hawk** (with machine parts) | Feathers, foil and a winch |
+| **Coil goat** (with machine parts) | Lightning jumps from horn to horn |
+| **Drill mole** (with machine parts) | Opens the way from below |
 
 ### The rust country
 
@@ -730,6 +735,8 @@ Factories that fell out of the sky, dunes of bolts, red rain. Brown, with sparks
 | **Magnet roach** (with machine parts) | Wears what it walks over |
 | **Crane rat** (with machine parts) | Lifts forty times its weight |
 | **Free drone** (with machine parts) | A machine that changed sides |
+| **Clockwork magpie** (with machine parts) | Three gears and a monocle |
+| **Train centipede** (with machine parts) | Forty-two legs, and room for everybody |
 
 ### The ember fields
 
@@ -746,6 +753,7 @@ Black crust, orange cracks, trees of smoke. Ash that falls upwards.
 | Ash moth | Gray until it opens its wings |
 | **Boiler tortoise** (with machine parts) | Runs on steam, slowly |
 | **Torch beetle** (with machine parts) | Welds shut what it does not like |
+| **Torch salamander** (with machine parts) | Two bottles and a hose |
 
 ### The glass desert
 
@@ -758,10 +766,12 @@ Dunes that melted and froze again, a sun in every splinter. White, and then sudd
 | Who lives here |  |
 | --- | --- |
 | Antlion | Digs the trap and waits at the bottom |
-| Darkling beetle | Drinks fog off its own back |
+| Dew beetle | Drinks fog off its own back |
 | Sand viper | Only its eyes are above the ground |
 | **Lens beetle** (with machine parts) | Sets fire to what it looks at |
 | **Glass scorpion** (with machine parts) | You see the sting, too late |
+| **Tank beetle** (with machine parts) | A water tower with legs |
+| **Cable viper** (with machine parts) | Half snake, half power line |
 
 ### The mirror flats
 
@@ -778,6 +788,7 @@ Salt to the horizon, one finger of water on it, the sky twice. Two of them.
 | Salt spider | Hunts reflections |
 | **Mirror strider** (with machine parts) | Skates on four dishes |
 | **Battery worm** (with machine parts) | Long, and never empty |
+| **Crane flamingo** (with machine parts) | A winch on its back, a hook in its beak |
 
 ### The seed jungle
 
@@ -795,6 +806,8 @@ Everything that grew before the war, all at once. Steam and birdsong.
 | Orchid bee | Carries the map in its smell |
 | **Mantis with surgeon’s arms** (with machine parts) | It still wants to help |
 | **Hummingbird drone** (with machine parts) | Nobody can say where one ends |
+| **Courier bee** (with machine parts) | Two brass tubes, and it will not tell |
+| **Ark walker** (with machine parts) | A garden under glass, on six legs |
 
 ### The quiet heath
 
@@ -812,6 +825,8 @@ Heather, standing stones, bones of large animals with their harnesses still on. 
 | Cricket | Keeps the time for everybody |
 | **Elephant without a harness** (with machine parts) | It kept one plate, to remember |
 | **Cargo mech in moss** (with machine parts) | Decides which way is down |
+| **Clockwork hare** (with machine parts) | The key never stops |
+| **Sky whale** (with machine parts) | An airship that grew a skin, and a forest on its back |
 
 ### The snow ring
 
@@ -829,6 +844,7 @@ Glaciers with ships inside, pines under blankets, blue caves. Northern lights, f
 | Owl | The quietest thing there is |
 | **Plough beetle** (with machine parts) | Opens the road for everybody behind it |
 | **Fox with one eye of glass** (with machine parts) | It sees heat |
+| **Radar owl** (with machine parts) | Two dishes for eyes |
 
 ### The black bowl
 
@@ -843,6 +859,9 @@ The crater of the first city. Nothing grows here yet. Red lightning that never l
 | The infected | Somebody you could still save |
 | **Monitor** (with machine parts) | One eye, one question |
 | **Enforcer** (with machine parts) | Counts everything |
+| **Hunter** (with machine parts) | No eyes, only a slit |
+| **Harvester** (with machine parts) | Six legs and a cage |
+| **Searchlight** (with machine parts) | Three legs, one light |
 | **The last androids** (with machine parts) | All of them have her face |
 
 ### The coral rings
@@ -857,8 +876,11 @@ Islands that are reefs that were ships. Blue on blue.
 | Octopus | Nine minds, one meal |
 | Seahorse | Rides the ropes |
 | Mantis shrimp | Sees sixteen colors, punches with two hands |
+| Air jelly | Swims in air as if nobody had told it |
 | **Diver octopus** (with machine parts) | Eight tools, all of them borrowed |
 | **Torpedo fish** (with machine parts) | It has been on its way for a thousand years |
+| **Piston shrimp** (with machine parts) | Two hammers from a shipyard |
+| **Diving bell jelly** (with machine parts) | The diver moved out |
 
 ## The craters
 
@@ -1133,6 +1155,246 @@ Six faculties of a broken mind live in them: Memory, Prediction, Balance, Identi
 - **Eats:** What the tide brings. **Is eaten by:** Gull
 - **With machine parts, Crab in a turret:** Its house still has a gun in it. It found out how the gun works.
 
+### Ghost crab
+
+*The primordial coast, 5 cm, Attention.* You see where it was.
+
+- **Alone:** Runs sideways faster than you run forward. Digs itself in within a second.
+- **On your thread:** Digs a pit beside the thread. Demons fall in and stay there.
+- **How to become one:** Be already sitting in its hole.
+- **Eats:** Whatever the tide leaves. **Is eaten by:** Gull, octopus
+- **With machine parts, Lantern crab:** Two ship’s lanterns for eyes. The fleet they belong to still looks for them.
+
+### Sea slug
+
+*The primordial coast, 4 cm, Identity.* Steals the weapons of what it eats.
+
+- **Alone:** Wears the stings of others on its back, and they still work.
+- **On your thread:** Whoever bites the thread beside it is stung by something it ate years ago.
+- **How to become one:** Be bitter. It loves bitter.
+- **Eats:** Air jellies, mostly. **Is eaten by:** Nobody twice
+- **With machine parts, Armed slug:** It ate a gun battery. Slowly.
+
+### Gull
+
+*The primordial coast, 60 cm, Prediction.* The first thing that is bigger than everything.
+
+- **Alone:** Rides the wind without moving a feather, and knows when it is going to turn.
+- **On your thread:** Carries the thread across the water, further than you could swim.
+- **How to become one:** Look like somebody’s lunch.
+- **Eats:** Ghost crab, hermit crab, perch. **Is eaten by:** Nobody. It is a gull
+- **With machine parts, Weather gull:** A horn, two cups and a compass. It tells the wind what to do.
+
+### Dragonfly nymph
+
+*The moss delta, 5 cm, Prediction.* Hydraulic jaw, hydraulic jump.
+
+- **Alone:** Its jaw is an arm. It is back before you know it was gone.
+- **On your thread:** Picks demons off the thread from a distance.
+- **How to become one:** Wait until it has missed once. It never has.
+- **Eats:** Tadpoles, mites. **Is eaten by:** Perch
+- **With machine parts, Piston nymph:** Two cylinders where muscles used to be. It can bite through a bolt.
+
+### Hedgehog
+
+*The one forest, 24 cm, Identity.* A wall with a nose.
+
+- **Alone:** Six hundred spines, and not one of them is in a hurry.
+- **On your thread:** Nobody bites the thread beside it. They tried.
+- **How to become one:** From the front, and friendly.
+- **Eats:** Beetles, slugs, cockroaches. **Is eaten by:** Owl
+- **With machine parts, Lightning hedgehog:** Every fifteenth spine is an antenna. Before a storm it hums.
+
+### Springtail
+
+*The fungus country, 0.2 cm, Balance.* Jumps a hundred times its height, and never knows where to.
+
+- **Alone:** A fork under its belly. It lets go, and is gone.
+- **On your thread:** Kicks demons off the thread like a ball.
+- **How to become one:** Hold on before it thinks of something.
+- **Eats:** Spores. **Is eaten by:** Everybody who is fast enough
+- **With machine parts, Spring-loaded springtail:** Five leaves of steel. Now it also lands somewhere else.
+
+### Swift
+
+*The root canyons, 17 cm, Balance.* Sleeps in the air.
+
+- **Alone:** The fastest thing with a heartbeat. It lands once, and then only for its children.
+- **On your thread:** The thread hums behind it, and demons lose their hold.
+- **How to become one:** Jump off something very high, and hope.
+- **Eats:** Midges, moths, everything that floats. **Is eaten by:** Hobby falcon
+- **With machine parts, Jet swift:** Two small turbines. It arrives before its own sound.
+
+### Goat
+
+*The root canyons, 1.3 m, Balance.* Knows every ledge.
+
+- **Alone:** Stands on what nobody else would call a place to stand.
+- **On your thread:** Cannot be shaken off. Not by wind, not by a flood, not by arguments.
+- **How to become one:** Salt.
+- **Eats:** Grass, rope, once a flag. **Is eaten by:** Nobody up there
+- **With machine parts, Coil goat:** Copper on both horns. When it shakes its head, lightning jumps across.
+
+### Rat
+
+*The rust country, 24 cm, Memory.* Has tasted everything once.
+
+- **Alone:** Gets through every pipe, and remembers each one.
+- **On your thread:** Keeps a spare piece of thread for when it is cut.
+- **How to become one:** Be a little bit of everything.
+- **Eats:** Cables, bread, secrets. **Is eaten by:** Owl, viper
+- **With machine parts, Crane rat:** Lifts forty times its weight, and puts it where you need it.
+
+### Magpie
+
+*The rust country, 46 cm, Attention.* Steals anything that shines.
+
+- **Alone:** Sees one gold thread in a dune of bolts.
+- **On your thread:** Steals the demons’ eyes. They cannot find the thread beside it.
+- **How to become one:** Shine.
+- **Eats:** Mites, moths, jewelry. **Is eaten by:** Hawk
+- **With machine parts, Clockwork magpie:** Three gears, one monocle and a necklace of nuts. It calls that dressed.
+
+### Salamander
+
+*The ember fields, 20 cm, Memory.* Sleeps in the coals, and remembers every fire.
+
+- **Alone:** Cannot burn. Where it has slept, the ground stays warm for a year.
+- **On your thread:** Burns demons that come close to the thread.
+- **How to become one:** Cool down. It likes company that is cooler.
+- **Eats:** Fire beetles. **Is eaten by:** Nobody with a tongue
+- **With machine parts, Torch salamander:** Two bottles and a hose. It was polite before that, too.
+
+### Fire beetle
+
+*The ember fields, 1.2 cm, Attention.* Finds every fire there ever was.
+
+- **Alone:** Smells smoke from forty kilometers away, and flies towards it.
+- **On your thread:** Lights the thread. It warms everybody on it.
+- **How to become one:** Smoke a little.
+- **Eats:** Charred wood. **Is eaten by:** Salamander, tree frog
+- **With machine parts, Torch beetle:** Welds shut what it does not like. It wears a mask for it.
+
+### Dew beetle
+
+*The glass desert, 2 cm, Memory.* Drinks fog off its own back.
+
+- **Alone:** Stands on its head at dawn, and the water comes to it.
+- **On your thread:** Gives a drop to whoever stands next to it. Torn thread grows together again.
+- **How to become one:** Be wet.
+- **Eats:** Dry grass. **Is eaten by:** Viper, skink
+- **With machine parts, Tank beetle:** A water tower with legs. The whole desert knows its name.
+
+### Sand viper
+
+*The glass desert, 70 cm, Prediction.* Only its eyes are above the ground.
+
+- **Alone:** Swims in sand. Strikes before you have decided where to go.
+- **On your thread:** Lies across the thread. Whoever comes near it stays where they are.
+- **How to become one:** Walk over it, and do not step on it.
+- **Eats:** Skink, rat, dew beetle. **Is eaten by:** Hawk
+- **With machine parts, Cable viper:** Half snake, half power line. It looks for a socket.
+
+### Flamingo
+
+*The mirror flats, 1.3 m, Balance.* A tower with an opinion.
+
+- **Alone:** Stands on one leg for a week. Sees both skies at once.
+- **On your thread:** Holds the thread high, so it reaches further.
+- **How to become one:** Be pink. It works with shrimp.
+- **Eats:** Brine shrimp. **Is eaten by:** Nobody can reach the important parts
+- **With machine parts, Crane flamingo:** A winch on its back and a hook in its beak. It lifts ships, one rivet at a time.
+
+### Hummingbird
+
+*The seed jungle, 10 cm, Control.* A heart with wings.
+
+- **Alone:** Stands still in the air. Everything else is moving.
+- **On your thread:** Sews the thread together again while it is still tearing.
+- **How to become one:** Nectar. Nothing else counts.
+- **Eats:** Nectar, gnats. **Is eaten by:** Mantis
+- **With machine parts, Hummingbird drone:** Nobody can say where one ends and the other begins. It can’t either.
+
+### Orchid bee
+
+*The seed jungle, 2.5 cm, Memory.* Carries the map in its smell.
+
+- **Alone:** Every flower it has ever visited is still on it.
+- **On your thread:** Carries something along the thread to whoever needs it.
+- **How to become one:** Smell like somewhere it has not been.
+- **Eats:** Orchids. **Is eaten by:** Jumping spider, tree frog
+- **With machine parts, Courier bee:** Two brass tubes. What is in them is none of your business.
+
+### Hare
+
+*The quiet heath, 60 cm, Prediction.* Is already somewhere else.
+
+- **Alone:** Turns at full speed. Whoever follows it runs straight on.
+- **On your thread:** Kicks. Nothing stays on the thread for long.
+- **How to become one:** Guess where it is going, and be there.
+- **Eats:** Clover. **Is eaten by:** Hawk, fox
+- **With machine parts, Clockwork hare:** You can hear it coming. The key never stops turning.
+
+### Cricket
+
+*The quiet heath, 3 cm, Memory.* Keeps the time for everybody.
+
+- **Alone:** One jump is a hundred steps. Its song tells you how warm it is.
+- **On your thread:** Plucks the thread by itself, always on the beat.
+- **How to become one:** In the rest between two notes.
+- **Eats:** Grass. **Is eaten by:** Skink, frog, magpie
+- **With machine parts, Music box cricket:** It plays the same song as before the war. It has not noticed.
+
+### Snowy owl
+
+*The snow ring, 58 cm, Attention.* The quietest thing there is.
+
+- **Alone:** Hears a heartbeat through a meter of snow, and makes no sound at all.
+- **On your thread:** Makes the thread silent. Demons pass it and do not know.
+- **How to become one:** Hold your breath. It will come and look why.
+- **Eats:** Rat, hare, hedgehog, scorpion. **Is eaten by:** Nobody hears it in time to try
+- **With machine parts, Radar owl:** Two dishes for eyes. It sees you before you were there.
+
+### Snow beetle
+
+*The snow ring, 1.4 cm, Control.* White on white, and in no hurry.
+
+- **Alone:** Its blood does not freeze. It walks when everybody else is scenery.
+- **On your thread:** Cools the thread. Demons near it forget what they were doing.
+- **How to become one:** Under the fur, where it is warm.
+- **Eats:** Lichen. **Is eaten by:** Fox, owl
+- **With machine parts, Plough beetle:** Opens the road for everybody behind it.
+
+### Seahorse
+
+*The coral rings, 12 cm, Balance.* Rides the ropes.
+
+- **Alone:** Holds on with its tail and lets the storm do the moving.
+- **On your thread:** Ties itself to the thread with a knot nobody has ever opened.
+- **How to become one:** Be a good piece of rope.
+- **Eats:** Tiny shrimp. **Is eaten by:** Torpedo fish
+- **With machine parts, Propeller seahorse:** The fin is gone. It goes faster now, and looks just as serious.
+
+### Mantis shrimp
+
+*The coral rings, 15 cm, Attention.* Sees sixteen colors, punches with two hands.
+
+- **Alone:** Its punch boils the water. Glass does not stop it.
+- **On your thread:** Hunts along the thread by itself, and hits twice.
+- **How to become one:** Wave. It waves back, and then it has only one hand.
+- **Eats:** Crabs, snails, windows. **Is eaten by:** Octopus, once
+- **With machine parts, Piston shrimp:** Two hammers from a shipyard. It likes them better than its own.
+
+### Air jelly
+
+*The coral rings, 30 cm, Identity.* Swims in air as if nobody had told it.
+
+- **Alone:** Has no bones, no brain and no problems.
+- **On your thread:** Its arms hang over the thread. Whoever bites there gets to know them.
+- **How to become one:** Drift.
+- **Eats:** Light, and what flies into it. **Is eaten by:** Sea slug
+- **With machine parts, Diving bell jelly:** It lives in a diving bell now. The diver moved out.
+
 ### Perch
 
 *The primordial coast, 25 cm, Attention.* Feels two wakes at the same time.
@@ -1175,12 +1437,26 @@ Six faculties of a broken mind live in them: Memory, Prediction, Balance, Identi
 | **Virus tower** | The fortress, all over the land | Sends the virus out, day and night. Nothing grows around it. Free the animals, tie them into a ring, and it falls. | In Earth it was never built |
 | **Monitor** | They slept under the moss | One eye and one question. Stay out of the light, or have moth dust on you. | In Ice it stares at the same spot forever |
 | **Enforcer** | One mind runs them all | Counts everything: hours, steps, words. It never runs. It doesn’t have to. | In Water it is still raising its hand |
+| **Hunter** | The black bowl. They run in front of the virus | No eyes, only a slit. It follows one footprint for a week. Shake the demon out, and it follows you, and wags. | In Ice you can walk past it and read its number |
+| **Harvester** | The works under the towers | Six legs and a cage. It collected large animals. The cage is open now, and it still walks its old way. | In Earth you can see what it carried |
+| **Searchlight** | The rim of the black bowl | Three legs and one light. What it sees, all of them know. Free it, and it lights your way home. | In Fire its light burns. In Water it bends around you |
 
 ### Changed sides
 
 | What | Where it comes from | What it does | In the four worlds |
 | --- | --- | --- | --- |
 | **Repair drone** | It was yours. It is still trying to fix you | Welds, lifts and remembers how everything looked when it was whole. | In Earth there is nothing left to do for it, and it just flies |
+| **Cargo mech in moss** | A cargo train that fell on the heath | Two gravity clamps: it decides which way is down. A tree grows on its shoulder, and it walks carefully. | In Earth it still has its paint, and a driver |
+| **Crane strider** | The harbor of the first city | Stands in the tide and fishes for what fell. Gulls live on it. Be it, and you step over forests. | In Water it is the only thing that is still dry |
+| **Ark walker** | The seed ark. This one got up and left | A garden under glass on six legs. Wherever it rests, something new grows. | In Ice the garden is the only green thing for miles |
+| **Sky whale** | An airship that forgot what it was built for | It carried people to the top. Then it grew a skin, and a forest on its back. It circles the island once a day. | In Earth it is an airship, and the band is playing |
+| **Train centipede** | A freight train that got tired of rails | Forty-two legs and room for everybody. It stops wherever you look at it long enough. | In Fire it is on time |
+| **Battery worm** | Twelve cells that did not want to be alone | Long, and never empty. Everybody on your thread gets a little of it. | In Ice it sleeps, and glows |
+| **Spool spider** | A cable drum from the signal mast | Its thread is copper and a kilometer long. Yours reaches twice as far beside it. | In Earth there are voices in the cable |
+| **Drill mole** | A tunnel nobody finished | Opens the way from below. Where it has been, demons fall into the ground. | In Ice it drills a blue street through the glacier |
+| **Kite hawk** | Feathers, foil and a winch | Half of it is a hawk. The other half is what the hawk could find. It flies better than before. | In Fire it rises by itself |
+| **Walking cap** | A scout that lost, and was worn | The mushroom does the thinking, the machine does the walking. Demons take it for a mushroom. | In Earth it is the other way around |
+| **Torpedo fish** | It has been on its way for a thousand years | The front became a fish. The back still has a plan. Nobody has told it that the ship is a reef now. | In Ice it hangs there, one meter before its goal |
 
 ### Yours
 

@@ -12,20 +12,12 @@ import { Virus, RED } from './virus.js';
 import { Zone } from './zones.js';
 import { once, enforcer, Falls, Rubbish, Memory, Sprout, Rift, makeRain, makeMountain } from './things.js';
 import { Sound } from './sound.js';
+import { Eye } from './camera.js';
 
 const _a = new V3(), _b = new V3(), _c = new V3(), _d = new V3(), _q = new Quat(), _q2 = new Quat(), R = Math.random, ca = col('#fff'), cb = col('#fff');
 const WORLDS = [ // what the air looks like in each mood: fog, fog towards the sun, sun, sky top, sky middle, leaves, sun strength, sky strength, fog thickness
   ['#4a1808', '#ff8236', '#ff9a50', '#2c0d06', '#a8401a', '#0e0402', 3.2, .42, .0052], ['#b4cbdc', '#f2f9ff', '#dcecff', '#86acc8', '#dbe7f0', '#7c95a6', 4.4, .95, .0040], ['#17605f', '#8cffe4', '#a6ffe6', '#0b444c', '#258480', '#082c30', 3.6, .62, .0098], ['#100920', '#5c3c1a', '#d0a050', '#080514', '#1c1032', '#0a0716', 1.1, .38, .0044]];
 const AGES = [['#5d7480', .8, '#8fa596', '#ffd48c'], ['#86704c', 1.25, '#a89a78', '#ffcf80'], ['#4a7c8c', .62, '#86a8a8', '#ffe2b0'], ['#7c6484', 1.0, '#a092a0', '#ffc0a0']];
-
-class Eye { // the camera. Its up follows your feet, a moment later
-  constructor(cam, w) { this.cam = cam; this.w = w; this.up = new V3(0, 1, 0); this.dir = new V3(0, 0, -1); this.pitch = .07; this.d = 12; this.at = new V3(); this.f = new V3(0, 0, -1); this.shake = 0; this.zoom = 1; this.lag = new V3(); }
-  turn(x, y) { this.dir.applyAxisAngle(this.up, -x); this.pitch = clamp(this.pitch + y, -1.2, 1.38); }
-  lean(up, k) { _q.setFromUnitVectors(this.up, up); _q2.identity().slerp(_q, k); this.up.applyQuaternion(_q2).normalize(); this.dir.applyQuaternion(_q2); flat(this.dir, this.up); if (this.dir.lengthSq() < 1e-4) this.dir.set(1, 0, 0); this.dir.normalize(); }
-  update(dt, p, up, size, far) {
-    this.lean(up, 1 - Math.exp(-3.4 * dt)); this.at.lerp(_a.copy(p).addScaledVector(this.up, 2.1 + size * 1.05), 1 - Math.exp(-(far ? 9 : 20) * dt)); const c = Math.cos(this.pitch), s = Math.sin(this.pitch); this.f.copy(this.dir).multiplyScalar(c).addScaledVector(this.up, -s); const want = (7.2 + size * 2.9) * this.zoom, t = this.w.ray(this.at, _b.copy(this.f).negate(), want, .45); this.d = t < this.d ? damp(this.d, t, 22, dt) : damp(this.d, t, 4, dt); const C = this.cam; C.position.copy(this.at).addScaledVector(this.f, -Math.max(this.d, 1.1)); if (this.shake > .002) { C.position.x += (R() - .5) * this.shake; C.position.y += (R() - .5) * this.shake; C.position.z += (R() - .5) * this.shake; this.shake = damp(this.shake, 0, 6, dt); } C.up.copy(this.up); C.lookAt(_b.copy(this.at).addScaledVector(this.f, 30)); C.updateMatrixWorld();
-  }
-}
 
 export class Game {
   constructor(canvas, ui, o = {}) { this.ui = ui; this.v = new View(canvas, o.tier ?? 2); this.scene = this.v.scene; this.cam = this.v.cam; this.sound = new Sound(); this.state = 'menu'; this.time = 0; this.opt = o; this.found = 0; this.age = 0; this.years = 0; this.size(); }

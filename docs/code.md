@@ -8,6 +8,7 @@ Made by `npm run book` from the first line of each file.
 
 | File | What it does |
 | --- | --- |
+| [camera.js](../parts/src/play/camera.js) | The camera. Its up follows your feet, a moment later, so walking up a wall feels like walking. |
 | [critters.js](../parts/src/play/critters.js) | Everybody who lives here, and the machines that wake up when you come near. Each has a brain that only ever says where it wants to go; |
 | [game.js](../parts/src/play/game.js) | The game itself: the camera, you, your light, slipping from body to body, and what happens when you lose one. |
 | [input.js](../parts/src/play/input.js) | One set of buttons for every body. Keyboard and mouse, gamepad, touch. |
@@ -61,14 +62,17 @@ Made by `npm run book` from the first line of each file.
 
 | File | What it does |
 | --- | --- |
+| [all.js](../parts/src/creatures/all.js) | Everybody by name. All models follow the same rules: +z is forward, y 0 is the ground. |
 | [android.js](../parts/src/creatures/android.js) | Her, whole. The only body there is that was android through and through. About 35 units tall, feet on y 0, faces +z. |
 | [ant.js](../parts/src/creatures/ant.js) | The ant. Workers wear it plain; you wear it with everything you've eaten bolted on. |
 | [enforcer.js](../parts/src/creatures/enforcer.js) | The ones who count. White, polite, and never asked who they work for. |
 | [kin.js](../parts/src/creatures/kin.js) | Moth, fish, hawk and squirrel: bodies the boards had first. |
+| [mechs.js](../parts/src/creatures/mechs.js) | Fifteen machines that walk, crawl, swim or fly. Most of them changed sides long ago and grew into the land; three still belong to the androids. |
 | [monitor.js](../parts/src/creatures/monitor.js) | The city's eyes. They slept under the moss for thousands of years, and they have been counting the whole time. |
 | [more.js](../parts/src/creatures/more.js) | Twelve more bodies, from every country. Same rules as the others: +z is forward, y 0 is the ground, the chip has grown in and its gold runs to every limb. |
 | [others.js](../parts/src/creatures/others.js) | Everybody else at the wreck. One function each; all face +z and stand on y 0. |
 | [veins.js](../parts/src/creatures/veins.js) | Living chips. Nobody here wears one: the body grew around it, and its wires became veins. |
+| [wild.js](../parts/src/creatures/wild.js) | Twenty-four more animals, so that every country is full: birds, beasts, things that crawl, and things from the reef. |
 
 ## People and the story scenes
 
@@ -104,10 +108,25 @@ Made by `npm run book` from the first line of each file.
 | [flora.js](../parts/src/map/flora.js) | Everything that stands on the big land by the thousand. Nothing is stored: a cloud of seeds travels with you and every seed asks the map |
 | [island.js](../parts/src/map/island.js) | The whole island in one piece: seven regions, three rivers, the sea, what is under the ground, and four other worlds in the same place. |
 | [land.js](../parts/src/map/land.js) | The big land, 3600 units across. At the start one pass works out slope, open sky and shadow for the whole map on the graphics card. |
+| [light.js](../parts/src/map/light.js) | The light over the big land: one mood for each of the five versions, and the air of every country. The atlas and the game share it. |
 | [path.js](../parts/src/map/path.js) | Made by world/way.py from way.js and the land: one point every eight units, and where on it each stop is. |
 | [places.js](../parts/src/map/places.js) | Puts the wrecks where they fell, when you are close enough to see them. |
 | [way.js](../parts/src/map/way.js) | The way up. Fifteen stops through all fourteen countries, and none of them can be left out: what you bring from one is what another one needs. |
 | [world.js](../parts/src/map/world.js) | The big world, in words and numbers: fourteen biomes, thirty craters, the way up. 3600 units across, a hundred times the first island. |
+
+## The game on the big land
+
+`parts/src/land/`
+
+| File | What it does |
+| --- | --- |
+| [bodies.js](../parts/src/land/bodies.js) | Everybody who lives on the big land. A body only knows where it wants to go; you, its own head, the thread or a demon tell it. |
+| [ending.js](../parts/src/land/ending.js) | How it ends. The last tower sinks, and there she is: her own body, overgrown, at the other end of the last thread. Then the whole land, the choice, and what comes of it. |
+| [ground.js](../parts/src/land/ground.js) | The big land as something you can stand on: one question, how far is it to the nearest surface, answers feet, camera and lasers alike. |
+| [long.js](../parts/src/land/long.js) | The long way: the whole land as one game. You walk, you touch somebody and are tied, you put a ring around a tower, and a country is free. |
+| [main.js](../parts/src/land/main.js) | Menus, words and the map for the big land, and the loop that runs it. |
+| [rings.js](../parts/src/land/rings.js) | Dead zones. A tower in the middle, roots around it, and demons in the animals. Put a ring of living things around it, end where you began, and the ground is yours. |
+| [thread.js](../parts/src/land/thread.js) | You are the thread. Whoever you touch is tied to you: some walk behind you, some stay where you put them and hold on. |
 
 ## The atlas
 
@@ -245,13 +264,16 @@ Made by `npm run book` from the first line of each file.
 | [gameshots.mjs](../test/gameshots.mjs) | gameshots.mjs [ids] [fps] [only n frames]: plays short pieces of the real game and hands them to Blender |
 | [glb.html](../test/glb.html) | shows a rigged GLB |
 | [glb.mjs](../test/glb.mjs) | opens a rigged GLB from film/glb and plays its moves |
+| [hand.mjs](../test/hand.mjs) | Plays the big land like a person would: real clicks and keys, pause, map, leave and go on. node test/hand.mjs   needs  node test/srv.mjs &  first. Pictures: /tmp/l_r0.jpg and on |
 | [isle.mjs](../test/isle.mjs) | pictures of the first island |
-| [land.mjs](../test/land.mjs) | pictures of the big land |
+| [kinds.mjs](../test/kinds.mjs) | kinds.mjs "gull,hare" [out] [az] [el]: a sheet with each of them, plain and with its machine. Without names: everybody there is. Pictures go to /tmp/kinds_0.jpg and on |
+| [land.mjs](../test/land.mjs) | plays the big land by script: node test/land.mjs "await E(() => go(2, ['up'])); await shot('walk')"   pictures go to /tmp/l_&lt;name>.jpg |
 | [lib.mjs](../test/lib.mjs) | opens a page in a browser without a window. Every script here uses it |
 | [light.mjs](../test/light.mjs) | the light in four colours on a test scene |
 | [look.mjs](../test/look.mjs) | free camera looks at the storyboard set: node look.mjs '[["name","S-code returning [from,at,fov]"],...]' W H |
 | [partsheet.mjs](../test/partsheet.mjs) | every part an ant can grow, on one sheet |
 | [rigs.mjs](../test/rigs.mjs) | hands the rigged characters to Blender. Needs save.mjs running |
+| [rings.mjs](../test/rings.mjs) | Plays the ring of every country by script and says whether it closes: node test/rings.mjs [coast marsh …]   needs  node test/srv.mjs &  first. Pictures go to /tmp/l_z_&lt;name>.jpg |
 | [rt.mjs](../test/rt.mjs) | the real thing: real loop, real key presses, no stepping by hand |
 | [run.mjs](../test/run.mjs) | drive the real game with a script: node run.mjs "&lt;js steps>"; helpers: go(sec, {held keys}, look), cam, shot(name) |
 | [run.sh](../test/run.sh) | shot.mjs without the noise |

@@ -24,8 +24,9 @@ Then open what it prints:
 
 | | |
 | --- | --- |
-| <http://localhost:8123/parts/> | **Small Parts**, the game (one region is playable) |
-| <http://localhost:8123/parts/atlas.html> | **The atlas**: the big world, 14 countries, 30 craters, the way up, creatures, machines, people, design |
+| <http://localhost:8123/parts/world.html> | **Small Parts**, the game: the whole big world on foot, fourteen countries, two endings |
+| <http://localhost:8123/parts/> | **Small Parts, the first region**: one place, smaller and in more detail |
+| <http://localhost:8123/parts/atlas.html> | **The atlas**: the big world, 14 countries, 30 craters, the way up, 49 creatures, 33 weapons and machines, people, design |
 | <http://localhost:8123/chipped/> | **Chipped**, the first game, finished |
 | <http://localhost:8123/island/> | the first, small island as a 3D map |
 
@@ -37,12 +38,12 @@ Opening the HTML files directly does not work, because browsers block modules th
 | --- | --- |
 | [`chat/`](chat) | **[The whole conversation](chat/conversation.md)** with all links, and [every prompt](chat/prompts.md) |
 | [`docs/`](docs) | the game constitution, the build plan, the ideas board, the world in words |
-| [`parts/`](parts) | the game and the atlas: engine, world, creatures, people, story scenes |
+| [`parts/`](parts) | the game and the atlas: engine, world, creatures, machines, people, story scenes |
 | [`world/`](world) | makes the big world: mountains, rivers, craters, countries, maps |
 | [`human/`](human) | makes the realistic people from the free MakeHuman body |
 | [`film/`](film) | Blender: renders the game's own scenes as film |
 | [`colab/`](colab) | the same on a rented graphics card |
-| [`pictures/`](pictures) | **[18 reference sheets](pictures/README.md)**: maps, countries, creatures, weapons, people, tricks. Also every creature and place as single pictures |
+| [`pictures/`](pictures) | **[24 reference sheets](pictures/README.md)**: maps, countries, creatures, weapons, walking machines, people, tricks. Also every creature and place as single pictures |
 | [`clips/`](clips) | finished film shots |
 | [`test/`](test) | scripts that play the game by themselves and take pictures |
 | [`chipped/`](chipped), [`island/`](island) | the first game, and the first map |
