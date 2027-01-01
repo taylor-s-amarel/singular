@@ -93,7 +93,8 @@ Copy `parts/`, `chipped/` and `island/` to any host that serves plain files. Not
 | What | How |
 | --- | --- |
 | The documents (`docs/world.md`, the index of everything) | `npm run book` |
-| The reference sheets in `pictures/sheets/` | `npm run sheets` |
+| The 18 reference sheets in `pictures/sheets/` | `npm run sheets`. As pages in the browser: <http://localhost:8123/tools/sheets.html> |
+| The pictures of everybody and every place, for the sheets | `node tools/pictures.mjs`, about 6 minutes without a graphics card |
 | three.js as one file | `npm install && node test/vend.mjs` |
 | The ants' brains in C against JavaScript | `node bench/run.mjs` |
 | The whole chat with every step | [chat/README.md](chat/README.md) |

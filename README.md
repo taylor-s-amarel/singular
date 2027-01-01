@@ -42,7 +42,8 @@ Opening the HTML files directly does not work, because browsers block modules th
 | [`human/`](human) | makes the realistic people from the free MakeHuman body |
 | [`film/`](film) | Blender: renders the game's own scenes as film |
 | [`colab/`](colab) | the same on a rented graphics card |
-| [`clips/`](clips), [`pictures/`](pictures) | finished shots, pictures, sheets, photo set |
+| [`pictures/`](pictures) | **[18 reference sheets](pictures/README.md)**: maps, countries, creatures, weapons, people, tricks. Also every creature and place as single pictures |
+| [`clips/`](clips) | finished film shots |
 | [`test/`](test) | scripts that play the game by themselves and take pictures |
 | [`chipped/`](chipped), [`island/`](island) | the first game, and the first map |
 | [`bench/`](bench) | a speed test: the ants' brains compiled against JavaScript |

@@ -128,7 +128,7 @@ Made by `npm run book` from the first line of each file.
 | File | What it does |
 | --- | --- |
 | [body.html](../parts/tools/body.html) | one person, any pose, any clothes |
-| [creature.html](../parts/tools/creature.html) |  |
+| [creature.html](../parts/tools/creature.html) | one creature, calm, yours or with a demon in it, with or without machine parts |
 | [dump.js](../parts/tools/dump.js) | Hands a moving scene to Blender: every shape once, and then, frame by frame, only what moved. |
 | [face.html](../parts/tools/face.html) | her face up close |
 | [island.html](../parts/tools/island.html) | the first island alone |
@@ -221,7 +221,10 @@ Made by `npm run book` from the first line of each file.
 | [book.mjs](../tools/book.mjs) | Writes docs/world.md (the whole world in words) and docs/code.md (what every file does), straight from the files themselves. npm run book |
 | [check.mjs](../tools/check.mjs) | Opens every page in a browser without a window, waits until it runs, looks for errors and takes a picture of each. node tools/check.mjs [name] |
 | [files.py](../tools/files.py) | Every file a page needs: follows its imports. tools/files.py &lt;entry.js> [more files or folders] : prints them, and writes a list to OUT (or /tmp/files.json) |
+| [pictures.mjs](../tools/pictures.mjs) | Takes the pictures for the sheets out of the atlas: everybody from several sides, what they can do, and every country in five versions. node tools/pictures.mjs [cast / places] [id …] |
 | [serve.mjs](../tools/serve.mjs) | The web server for everything in here. npm start, or: node tools/serve.mjs [port] |
+| [sheets.html](../tools/sheets.html) | The reference sheets. Each one is a page that reads the same data as the game and the atlas: open /tools/sheets.html for the list, ?s=map for one. tools/sheets.mjs turns them into pictures. |
+| [sheets.mjs](../tools/sheets.mjs) | Turns the reference sheets into pictures: pictures/sheets/01-map.jpg and so on. node tools/sheets.mjs [name …] |
 
 ## Playing by script
 

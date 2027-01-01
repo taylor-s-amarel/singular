@@ -45,6 +45,7 @@ These came up again and again. Treat them as hard rules.
 | **Small Parts, the game** | One region: the giant in the moss, eight bodies, slipping, lasers, the light in four worlds, demons, four dead zones, parts that grow into you, falling and waking up ages later, an ending. The opening as seven moving 3D scenes |
 | **The big world** | 14 countries, 30 craters, rivers, plants, wrecks, five versions, flat maps, 15 stops. In the atlas, **not in the game yet** |
 | **The atlas** | World, countries, the way up, 25 creatures, 19 weapons and machines, people, design. Everything can be turned around |
+| **Sheets** | [18 reference sheets](pictures/README.md) as pictures, and every creature and place from several sides. `npm run sheets` makes them from the data |
 | **People** | Six people on one real body, faces, a wardrobe in layers, hair, wings |
 | **Film** | Ten story shots in full HD, in `clips/` |
 | **Documents** | Constitution, build plan, ideas board, the world in words |
@@ -53,8 +54,7 @@ These came up again and again. Treat them as hard rules.
 
 1. **The game gets the big world and the thread.** Load land and craters around the player, put in the living ring, what runs along the thread, and the view from I to we. Start with the coast and the moss delta.
 2. **The trailer.** Missing: gameplay shots (`film/edl.json`, 12 to 17), a title card, music and sound, the final cut.
-3. **Reference sheets and labelled maps as pictures**, from the atlas.
-4. The 3-minute film, the other characters' photo sets, more looks to choose from.
+3. The 3-minute film, the other characters' photo sets, more looks to choose from.
 
 **Never tested:** touch and gamepad on real devices, the atlas on a real phone, other people playing it.
 

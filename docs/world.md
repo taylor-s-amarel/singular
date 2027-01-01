@@ -6,7 +6,7 @@ Made by `npm run book` from the same files the game and the atlas read, so it is
 
 The same land in [Fire](../parts/maps/fire.webp), [Ice](../parts/maps/ice.webp), [Water](../parts/maps/water.webp) and [Earth](../parts/maps/earth.webp). In Earth the craters are gone, and the first city still stands.
 
-**Contents:** [The way up](#the-way-up) · [What needs what](#what-needs-what) · [The countries](#the-countries) · [The craters](#the-craters) · [Creatures](#creatures) · [Weapons and machines](#weapons-and-machines) · [People](#people)
+**Contents:** [The way up](#the-way-up) · [What needs what](#what-needs-what) · [The countries](#the-countries) · [The craters](#the-craters) · [Creatures](#creatures) · [Weapons and machines](#weapons-and-machines) · [Thirty-six tricks](#thirty-six-tricks) · [People](#people)
 
 ## The way up
 
@@ -1187,6 +1187,88 @@ Six faculties of a broken mind live in them: Memory, Prediction, Balance, Identi
 | What | Where it comes from | What it does | In the four worlds |
 | --- | --- | --- | --- |
 | **The living ring** | You, and everybody you have been | Tie animals into a ring around a dead zone. When it closes, the ground inside comes back to life. | Fire, cold, weight and time run along the thread from one to the next |
+
+## Thirty-six tricks
+
+When she fell, her mind broke into six pieces. Every piece you get back brings six things you can do with the thread, in every body.
+
+### Memory
+
+*Comes back at stop 1, the primordial coast.* You can find your way back, and replay the last safe route.
+
+| Trick | What it does |
+| --- | --- |
+| **Waymark** | Tie the thread to a stone. One button brings you back to it |
+| **Food trail** | Leave crumbs. Whoever follows them ends up where you want them |
+| **Afterimage** | Your last three seconds walk behind you, and the demons bite those |
+| **False orders** | Play back a signal you have heard. A machine obeys it once |
+| **Homeward** | Everybody on your thread finds the way home without you |
+| **Ambush map** | You see where each hunter came from the last time |
+
+### Attention
+
+*Comes back at stop 2, the moss delta.* A second task while you move: keep a thread, a light or an order alive without looking at it.
+
+| Trick | What it does |
+| --- | --- |
+| **Silk spool** | The thread keeps running out behind you while your hands do something else |
+| **Wingman** | One on your thread flies beside you and covers your back |
+| **Snare** | Leave a loop on the ground. It closes when somebody steps in |
+| **Shared aim** | Everybody on your thread looks where you look |
+| **Chorus** | Three call at the same time, and nobody can tell where you are |
+| **Dead letter** | Leave an order in a body. It carries it out when you are long gone |
+
+### Identity
+
+*Comes back at stop 8, the root canyons.* You see the moment a grab turns into a way in.
+
+| Trick | What it does |
+| --- | --- |
+| **Backflow** | When something grabs you, run along its grip and into it |
+| **Shed shell** | Leave your skin behind, and let them fight it |
+| **Echo grip** | What you hold stays held after you have left the body |
+| **False pulse** | Let your chip beat like theirs. A demon takes you for one of its own |
+| **Second self** | Two bodies do the same thing at the same time |
+| **Live wire** | Whoever bites the thread gets what is running through it |
+
+### Control
+
+*Comes back at stop 5, the rust country.* Two things at once: split shots, one hand holds, one hand works.
+
+| Trick | What it does |
+| --- | --- |
+| **Capacitor** | Save up heat, cold or water, and let it go all at once |
+| **Stinger** | One stab, and the poison runs down the thread to everybody who is tied to it |
+| **Rail pair** | Two bodies, one thread between them. What you lay on it flies |
+| **Dose** | Give exactly enough. A little warmth thaws, a lot burns |
+| **Overdrive** | Five seconds of everything at double speed, and then you are tired |
+| **Arc relay** | A spark jumps along the thread from one to the next |
+
+### Balance
+
+*Comes back at stop 13, the snow ring.* You keep the horizon when you fall, and take your speed along into the next body.
+
+| Trick | What it does |
+| --- | --- |
+| **Kick off** | Push yourself off the body you leave, and keep its speed |
+| **Wing buds** | A short glide, in any body |
+| **Bank force** | Save up a fall, and spend it when you land |
+| **Wing beat** | One beat, and everybody around you is somewhere else |
+| **Free fall** | While you fall, time is slow enough to turn around |
+| **Bail out** | Leave a body in the air, just before it lands |
+
+### Prediction
+
+*Comes back at stop 14, the gun.* You see where it will be.
+
+| Trick | What it does |
+| --- | --- |
+| **Lead** | A small light shows where it is going to be |
+| **Dead angle** | You see where nobody is looking |
+| **Second shot** | The first one drives it to where the second one already is |
+| **Trip line** | Pull the thread tight where it is going to step |
+| **Foregone** | Do it now, and it happened half a second ago |
+| **Slingshot** | Swing around something heavy, and let go |
 
 ## People
 
