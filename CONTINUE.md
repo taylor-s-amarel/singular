@@ -57,7 +57,9 @@ These came up again and again. Treat them as hard rules.
 2. **The trailer.** Missing: gameplay shots (`film/edl.json`, 12 to 17; the big world is made for them), a title card, music and sound, the final cut.
 3. The 3-minute film, the other characters' photo sets, more looks to choose from.
 
-**Never tested:** the big world on a real graphics card, touch and gamepad on real devices, anything on a real phone, other people playing it.
+**Measured on a real graphics card** (the owner's computer, Chrome, 1920 × 954): 60 pictures a second at full sharpness. The graphics card needs 5 milliseconds for one, the game itself 1. Inside Claude's viewer the page may not hold the mouse; the game still turns when the mouse moves, and keeps turning at the edges. With `npm start` it can hold the mouse.
+
+**Never tested:** touch and gamepad on real devices, anything on a real phone, other people playing it.
 
 ## How to run and test
 
@@ -83,6 +85,8 @@ node test/atlas.mjs '["A.go(\"way\"); run(2)", "A.secs.world.pick(\"stop\", \"ju
 
 In `land.mjs`, `go(seconds, keys)` steps the game, `to(x, z)` puts you somewhere, `at('marsh')` in front of a tower, `tie(n, kinds)` gives you animals, `ring(n)` builds a ring, `info()` says what is going on, `G` is the game. In `run.mjs`, `go(seconds, keys, options)` steps the game. Keys: `up dn lf rt jump dash slip shine fire let`. `to(x, y, z)` moves you, `aimAt([x, y, z])` looks somewhere, `info()` says where you are. With `?test` the pages start without a click and wait for the script.
 
+Too slow somewhere? The key left of 1 shows the speed meter of the big world. While it is open, 6 to 0 switch off plants, shadows, animals, ground and effects, so you see what costs the time.
+
 Look at single things in a browser:
 
 - a person: `/parts/tools/body.html?m=../src/story/folk.js&f=her&still=1` (`her`, `elites`, `workers`)
@@ -104,4 +108,5 @@ Look at single things in a browser:
 - Hair in fast wind needs `hair.soft = 5` and `hair.solid = false`, otherwise it stands out like a sea urchin. Shot 06 still shows a little of that.
 - In `film/py/anim.py` a frame stores only what changed, so always start at frame 0.
 - Four samples per pixel are enough for a preview, because `finish.py` keeps the last frame. Out-of-focus small things need more.
+- The sharpness of the big world follows what the graphics card itself needs for one picture (`sharpen()` in `land/main.js`), not pictures per second. A screen that is locked to 60 makes those useless as a measure.
 - All of this was made on a machine without a graphics card. Pictures in the browser take one to two seconds each there; on a normal computer the game runs live.

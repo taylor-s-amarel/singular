@@ -343,3 +343,7 @@ Everything the owner asked for, word for word and in order, with the time (New Y
 **76. 01:41**
 
 > Here is the full conversation you should convert to a file with all links and get on github
+
+**77. 03:33**
+
+> We need more animals and more mechs is this all going into github

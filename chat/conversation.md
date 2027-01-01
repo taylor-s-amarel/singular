@@ -1,6 +1,6 @@
 # The whole conversation
 
-**76 prompts and every answer, in order,** from December 31, 2026, 15:21 to January 1, 2027, 01:41 (New York time). It starts with the first idea and ends with the request for this page.
+**77 prompts and every answer, in order,** from December 31, 2026, 15:21 to January 1, 2027, 03:33 (New York time). It starts with the first idea. Up to prompt 76 it is the shared copy of the chat; what came after was added by hand.
 
 - Prompts are word for word, with their spelling.
 - Links work, and the pictures stand where they were sent.
@@ -89,6 +89,7 @@ Only the prompts: [prompts.md](prompts.md). All links in one list: [at the end](
 | [74](#74-you-0129) | 01:29 | Public is fine |
 | [75](#75-you-0131) | 01:31 | Are you including every single prompts, this entire chat conversations, not only what was made b… |
 | [76](#76-you-0141) | 01:41 | Here is the full conversation you should convert to a file with all links and get on github |
+| [77](#77-you-0333) | 03:33 | We need more animals and more mechs is this all going into github |
 
 </details>
 
@@ -1433,6 +1434,14 @@ Got it, I've read the whole thing. I'm turning it into one readable page: every 
 
 One thing I take out because the repository is public: your e-mail address, which is in there once. All links stay, including the Google Drive ones.
 
+### 77. You, 03:33
+
+> We need more animals and more mechs is this all going into github
+
+**Claude** *(in short)*
+
+Yes, all of it goes into GitHub. The game in the big world is the next thing to go up; I'm finishing its ending first. Then I make more animals and more mechs: real 3D models that go into the game, the atlas and the sheets, and into GitHub too.
+
 ## All links
 
 **Artifacts of this project** Private to the owner until shared. Each one is also in this repository as files.
@@ -1441,7 +1450,8 @@ One thing I take out because the repository is public: your e-mail address, whic
 - [Small Parts: build plan](https://claude.ai/artifact/XG8tgrxuZiohsaoYR25YhZ) · here: [docs/build-plan.md](../docs/build-plan.md)
 - [Small Parts: game constitution](https://claude.ai/artifact/DqxA8LZdsiqaBCgmexZVDj) · here: [docs/constitution.md](../docs/constitution.md)
 - [Small Parts: more ideas (whiteboard)](https://claude.ai/artifact/HY9Em7iaqq29uCSj6C3ic9) · here: [docs/ideas.md](../docs/ideas.md)
-- [Small Parts (the game)](https://claude.ai/artifact/MqV1Xy7pwSFcFNjbfDr1ym) · here: [parts](../parts)
+- [Small Parts: the big world (the game)](https://claude.ai/artifact/STPBN7n2QBxy1VoMS4ouxy) · here: [parts/world.html](../parts/world.html)
+- [Small Parts, the first region](https://claude.ai/artifact/MqV1Xy7pwSFcFNjbfDr1ym) · here: [parts](../parts)
 - [Small Parts: the atlas](https://claude.ai/artifact/5ZmCUs4txWjamXFgQDQeLx) · here: [parts/atlas.html](../parts/atlas.html)
 
 **Google Drive** Only the owner of the Drive can open these.

@@ -13,15 +13,16 @@ Each is 3840 pixels wide, so you can zoom in. They are made from the same data a
 | 5 | [Thirty craters](sheets/05-craters.jpg) | What fell, what grew, and the heart of each |
 | 6 | [The way up](sheets/06-way.jpg) | 15 stops, what each one needs and what it gives you |
 | 7 | [Zones and levels](sheets/07-levels.jpg) | Four levels and the rooms below for every stop |
-| 8 to 10 | Creatures [1](sheets/08-creatures1.jpg), [2](sheets/09-creatures2.jpg), [3](sheets/10-creatures3.jpg) | 25 bodies from four sides, power, way in, who eats whom, size |
-| 11 | [Animals that took in a machine](sheets/11-machines.jpg) | 15 of them, before and after, and what is not built yet |
-| 12 | [Weapons and machines](sheets/12-weapons.jpg) | 19, and how each one works in the other versions |
-| 13 | [People](sheets/13-people.jpg) | The android and her layers, the last androids, the top, the ground |
-| 14 | [How everybody moves](sheets/14-moves.jpg) | Moves in five steps, and what each body does with the thread |
-| 15 | [Thirty-six tricks](sheets/15-tricks.jpg) | Six for every piece of her mind |
-| 16 | [Who eats whom](sheets/16-food.jpg) | Every line is a way from a small body into a bigger one |
-| 17 | [How big everybody is](sheets/17-sizes.jpg) | From one millimeter to three meters |
-| 18 | [Colors, materials and the chip](sheets/18-design.jpg) | What gold, teal and red mean, and everything else about the look |
+| 8 to 13 | Creatures [1](sheets/08-creatures1.jpg), [2](sheets/09-creatures2.jpg), [3](sheets/10-creatures3.jpg), [4](sheets/11-creatures4.jpg), [5](sheets/12-creatures5.jpg), [6](sheets/13-creatures6.jpg) | 49 bodies from four sides, power, way in, who eats whom, size |
+| 14 to 16 | Animals that took in a machine [1](sheets/14-machines1.jpg), [2](sheets/15-machines2.jpg), [3](sheets/16-machines3.jpg) | 39 of them, before and after, and what is not built yet |
+| 17 | [Weapons and machines](sheets/17-weapons.jpg) | What you can grow, what people built, and how each one works in the other versions |
+| 18 | [Machines that walk, crawl and fly](sheets/18-mechs.jpg) | 14 of them, from a battery worm to a sky whale |
+| 19 | [People](sheets/19-people.jpg) | The android and her layers, the last androids, the top, the ground |
+| 20 | [How everybody moves](sheets/20-moves.jpg) | Moves in five steps, and what each body does with the thread |
+| 21 | [Thirty-six tricks](sheets/21-tricks.jpg) | Six for every piece of her mind |
+| 22 | [Who eats whom](sheets/22-food.jpg) | Every line is a way from a small body into a bigger one |
+| 23 | [How big everybody is](sheets/23-sizes.jpg) | From one millimeter to three meters |
+| 24 | [Colors, materials and the chip](sheets/24-design.jpg) | What gold, teal and red mean, and everything else about the look |
 
 ![The whole land](sheets/01-map.jpg)
 

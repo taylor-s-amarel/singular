@@ -8,5 +8,5 @@ def go(p):
 go(sys.argv[1]); ex=[l for l in sys.argv[2:]]
 for e in ex:
     if os.path.isdir(R+e): seen+= [os.path.join(e,f) for f in sorted(os.listdir(R+e))]
-    else: seen.append(e)
+    elif e not in seen: go(e) if e.endswith('.js') else seen.append(e)
 PAGE={"src/atlas/main.js":"atlas.html","src/land/main.js":"world.html"}.get(sys.argv[1],"index.html"); L=[{"as":"index.html","path":R+PAGE}]+[{"as":p,"path":R+p} for p in seen]; json.dump(L,open(os.environ.get('OUT','/tmp/files.json'),'w')); print(len(L), sum(os.path.getsize(x['path']) for x in L)//1024,'KB'); print(json.dumps(L))
